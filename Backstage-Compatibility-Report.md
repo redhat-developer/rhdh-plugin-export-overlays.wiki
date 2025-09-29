@@ -1,11 +1,10 @@
 ## Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.42.5`).
-18 incompatible workspaces, 9 of which are mandatory:
+17 incompatible workspaces, 8 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/pagerduty-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-backend) | 1.39.1 | :red_circle: |  |
-| [workspaces/pingidentity](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pingidentity) | 1.39.0 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/pingidentity/backstage.json) |
 | [workspaces/backstage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.39.1 | :red_circle: |  |
 | [workspaces/roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.39.1 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__roadie-backstage-plugins) |
 | [workspaces/rbac](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/rbac) | 1.39.0 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/rbac/backstage.json) |
