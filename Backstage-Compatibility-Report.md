@@ -1,7 +1,7 @@
 ## Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.42.5`).
-16 incompatible workspaces, 7 of which are mandatory:
+15 incompatible workspaces, 7 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/pagerduty-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-backend) | 1.39.1 | :red_circle: |  |
@@ -12,7 +12,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-azure-repositories) | 1.39.1 | :red_circle: |  |
 | [workspaces/pagerduty-frontend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-frontend) | 1.39.1 | :red_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugin/commits/main/backstage.json) |
 | [workspaces/apiconnect](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.39.1 | :white_circle: |  |
-| [workspaces/config-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/config-viewer) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/proberaum/backstage-plugins/commits/main/workspaces/config-viewer/backstage.json) |
 | [workspaces/dynatrace-dql](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace-dql) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/Dynatrace/backstage-plugin/commits/main/backstage.json) |
 | [workspaces/kiali](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/kiali) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/kiali/backstage.json) |
 | [workspaces/acs](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
