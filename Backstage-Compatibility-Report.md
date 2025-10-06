@@ -1,12 +1,11 @@
 ## Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.42.5`).
-9 incompatible workspaces, 4 of which are mandatory:
+8 incompatible workspaces, 3 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/pagerduty-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-backend) | 1.39.1 | :red_circle: |  |
 | [workspaces/roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.39.1 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__roadie-backstage-plugins) |
-| [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-azure-repositories) | 1.39.1 | :red_circle: |  |
 | [workspaces/pagerduty-frontend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-frontend) | 1.39.1 | :red_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugin/commits/main/backstage.json) |
 | [workspaces/apiconnect](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.39.1 | :white_circle: |  |
 | [workspaces/dynatrace-dql](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace-dql) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/Dynatrace/backstage-plugin/commits/main/backstage.json) |
