@@ -1,13 +1,12 @@
 ## Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.42.5`).
-11 incompatible workspaces, 6 of which are mandatory:
+10 incompatible workspaces, 5 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/pagerduty-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-backend) | 1.39.1 | :red_circle: |  |
 | [workspaces/backstage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.39.1 | :red_circle: |  |
 | [workspaces/roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.39.1 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__roadie-backstage-plugins) |
-| [workspaces/rbac](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/rbac) | 1.39.0 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__rbac) |
 | [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-azure-repositories) | 1.39.1 | :red_circle: |  |
 | [workspaces/pagerduty-frontend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-frontend) | 1.39.1 | :red_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugin/commits/main/backstage.json) |
 | [workspaces/apiconnect](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.39.1 | :white_circle: |  |
