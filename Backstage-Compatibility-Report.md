@@ -1,11 +1,10 @@
 ## Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.42.5`).
-2 incompatible workspaces, 0 of which are mandatory:
+1 incompatible workspaces, 0 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/apiconnect](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.39.1 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__apiconnect) |
-| [workspaces/acs](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.39.1 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__acs) |
 
 ### How to fix
 You have 3 main options:
