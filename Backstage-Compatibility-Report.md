@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.45.3`).
-55 incompatible workspaces, 28 of which are mandatory:
+54 incompatible workspaces, 27 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/github-actions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-actions) | 1.42.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__github-actions) |
@@ -31,7 +31,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/scaffolder-backend-module-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-sonarqube) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-backend-module-sonarqube) |
 | [workspaces/lighthouse](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/lighthouse) | 1.42.4 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__lighthouse) |
 | [workspaces/3scale](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/3scale) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__3scale) |
-| [workspaces/orchestrator](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/orchestrator) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__orchestrator) |
 | [workspaces/icon-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/icon-viewer) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/proberaum/backstage-plugins/commits/main/workspaces/icon-viewer/backstage.json) |
 | [workspaces/mta](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mta) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/mta/backstage.json) |
 | [workspaces/announcements](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/announcements) | 1.42.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__announcements) |
