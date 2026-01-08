@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.45.3`).
-54 incompatible workspaces, 27 of which are mandatory:
+53 incompatible workspaces, 27 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/github-actions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-actions) | 1.42.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__github-actions) |
@@ -41,7 +41,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/translations](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/translations) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__translations) |
 | [workspaces/kiali](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/kiali) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__kiali) |
 | [workspaces/servicenow](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/servicenow) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__servicenow) |
-| [workspaces/todo](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/todo) | 1.42.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__todo) |
 | [workspaces/openshift-image-registry](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/openshift-image-registry) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__openshift-image-registry) |
 | [workspaces/mcp-integrations](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mcp-integrations) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/mcp-integrations/backstage.json) |
 | [workspaces/redhat-resource-optimization](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/redhat-resource-optimization) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/redhat-resource-optimization/backstage.json) |
