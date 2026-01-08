@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.45.3`).
-51 incompatible workspaces, 26 of which are mandatory:
+50 incompatible workspaces, 25 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/github-actions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-actions) | 1.42.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__github-actions) |
@@ -18,7 +18,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/pagerduty](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty) | 1.42.5 | :red_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugins/commits/main/backstage.json) |
 | [workspaces/roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__roadie-backstage-plugins) |
 | [workspaces/github-issues](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-issues) | 1.42.4 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__github-issues) |
-| [workspaces/keycloak](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/keycloak) | 1.42.4 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__keycloak) |
 | [workspaces/rbac](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/rbac) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__rbac) |
 | [workspaces/global-floating-action-button](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/global-floating-action-button) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__global-floating-action-button) |
 | [workspaces/gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/gitlab) | 1.42.5 | :red_circle: | [BS Version History](https://github.com/immobiliare/backstage-plugin-gitlab/commits/main/backstage.json) |
