@@ -1,10 +1,9 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.45.3`).
-18 incompatible workspaces, 2 of which are mandatory:
+17 incompatible workspaces, 1 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
-| [workspaces/scaffolder-relation-processor](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-relation-processor) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-relation-processor) |
 | [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-azure-repositories) | 1.29.0 | :red_circle: |  |
 | [workspaces/icon-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/icon-viewer) | 1.44.0 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__icon-viewer) |
 | [workspaces/mta](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mta) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/mta/backstage.json) |
