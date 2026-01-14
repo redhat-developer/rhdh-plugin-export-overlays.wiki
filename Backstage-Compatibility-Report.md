@@ -1,14 +1,13 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.45.3`).
-16 incompatible workspaces, 1 of which are mandatory:
+13 incompatible workspaces, 1 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-azure-repositories) | 1.29.0 | :red_circle: |  |
 | [workspaces/mta](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mta) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/mta/backstage.json) |
 | [workspaces/apiconnect](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.40.0 | :white_circle: |  |
 | [workspaces/aws-ecs](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/aws-ecs) | 1.43.1 | :white_circle: | [BS Version History](https://github.com/awslabs/backstage-plugins-for-aws/commits/main/backstage.json) |
-| [workspaces/config-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/config-viewer) | 1.44.1 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__config-viewer) |
 | [workspaces/dynatrace-dql](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace-dql) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/Dynatrace/backstage-plugin/commits/main/backstage.json) |
 | [workspaces/kiali](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/kiali) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__kiali) |
 | [workspaces/openshift-image-registry](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/openshift-image-registry) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__openshift-image-registry) |
@@ -17,8 +16,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/adr](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/adr) | 1.42.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__adr) |
 | [workspaces/acs](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.40.2 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
 | [workspaces/tech-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/tech-insights) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/tech-insights/backstage.json) |
-| [workspaces/env-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/env-viewer) | 1.44.0 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__env-viewer) |
-| [workspaces/github-notifications](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-notifications) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__github-notifications) |
 | [workspaces/mcp-chat](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mcp-chat) | 1.42.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/mcp-chat/backstage.json) |
 
 <details>
