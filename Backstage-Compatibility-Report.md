@@ -13,7 +13,7 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-azure-repositories) | 1.29.0 | :white_circle: |  |
 | [workspaces/acs](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.40.2 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
 | [workspaces/tech-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/tech-insights) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/tech-insights/backstage.json) |
-| [workspaces/mcp-chat](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mcp-chat) | 1.42.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/mcp-chat/backstage.json) |
+| [workspaces/mcp-chat](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mcp-chat) | 1.42.0 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__mcp-chat) |
 
 <details>
 <summary><strong>How to fix</strong></summary>
