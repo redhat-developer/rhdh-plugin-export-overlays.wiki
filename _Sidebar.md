@@ -16,7 +16,7 @@
   * [release-1.9](release-1.9)
 
 ### 📈 Stats
-* **68** workspaces
+* **67** workspaces
 * **7** with patches
 
 ### 🔗 External Resources
