@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.48.3`).
-67 incompatible workspaces, 38 of which are mandatory:
+66 incompatible workspaces, 37 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.45.2 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/quickstart/backstage.json) |
@@ -17,7 +17,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/backstage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.45.3 | :red_circle: |  |
 | [workspaces/homepage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/homepage) | 1.45.3 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/homepage/backstage.json) |
 | [workspaces/jenkins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/jenkins) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__jenkins) |
-| [workspaces/analytics](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/analytics) | 1.45.1 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__analytics) |
 | [workspaces/scaffolder-backend-module-kubernetes](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-kubernetes) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-backend-module-kubernetes) |
 | [workspaces/adoption-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/adoption-insights) | 1.45.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__adoption-insights) |
 | [workspaces/extensions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/extensions) | 1.45.2 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/extensions/backstage.json) |
