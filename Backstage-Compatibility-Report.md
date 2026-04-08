@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.48.3`).
-65 incompatible workspaces, 37 of which are mandatory:
+64 incompatible workspaces, 36 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.45.2 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/quickstart/backstage.json) |
@@ -10,7 +10,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/quay](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quay) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quay) |
 | [workspaces/azure-devops](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/azure-devops) | 1.45.1 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__azure-devops) |
 | [workspaces/pingidentity](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pingidentity) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__pingidentity) |
-| [workspaces/argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/argocd) | 1.45.1 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__argocd) |
 | [workspaces/dynatrace](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace) | 1.45.1 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__dynatrace) |
 | [workspaces/topology](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/topology) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__topology) |
 | [workspaces/scaffolder-relation-processor](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-relation-processor) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-relation-processor) |
