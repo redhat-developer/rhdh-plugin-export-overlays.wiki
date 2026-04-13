@@ -16,8 +16,8 @@
   * [release-1.9](release-1.9)
 
 ### 📈 Stats
-* **67** workspaces
-* **7** with patches
+* **66** workspaces
+* **6** with patches
 
 ### 🔗 External Resources
 * [Dynamic Plugins Docs](https://github.com/redhat-developer/rhdh/tree/main/docs/dynamic-plugins)

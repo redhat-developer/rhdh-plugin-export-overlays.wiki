@@ -8,7 +8,7 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 |-----------|---------|
 | Target Backstage | `1.48.3` |
 | Node.js | `22.22.0` |
-| Export CLI | `@red-hat-developer-hub/cli@1.10.2` |
+| Export CLI | `@red-hat-developer-hub/cli@1.10.4` |
 
 > 🔄 *Auto-generated from `versions.json`*
 
@@ -33,8 +33,8 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 
 | Metric | Count |
 |--------|-------|
-| Total Workspaces | 67 |
-| Workspaces with Patches | 7 |
+| Total Workspaces | 66 |
+| Workspaces with Patches | 6 |
 
 > 🔄 *Auto-generated from repository structure*
 
@@ -49,4 +49,4 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 - [Backstage Official Documentation](https://backstage.io/docs)
 
 ---
-*Last synced: 2026-04-06*
+*Last synced: 2026-04-13*
