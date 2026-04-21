@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.49.4`).
-52 incompatible workspaces, 29 of which are mandatory:
+51 incompatible workspaces, 28 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.45.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
@@ -28,7 +28,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/rbac](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/rbac) | 1.45.1 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__rbac) |
 | [workspaces/gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/gitlab) | 1.42.5 | :red_circle: | [BS Version History](https://github.com/immobiliare/backstage-plugin-gitlab/commits/main/backstage.json) |
 | [workspaces/acr](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acr) | 1.48.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__acr) |
-| [workspaces/lightspeed](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/lightspeed) | 1.47.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__lightspeed) |
 | [workspaces/bulk-import](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/bulk-import) | 1.45.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__bulk-import) |
 | [workspaces/tekton](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/tekton) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__tekton) |
 | [workspaces/scaffolder-backend-module-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-sonarqube) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-backend-module-sonarqube) |
