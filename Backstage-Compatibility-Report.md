@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.49.4`).
-34 incompatible workspaces, 15 of which are mandatory:
+33 incompatible workspaces, 14 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/github-actions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-actions) | 1.45.1 | :red_circle: |  |
@@ -13,7 +13,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/pagerduty](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty) | 1.40.0 | :red_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugins/commits/main/backstage.json) |
 | [workspaces/scaffolder-backend-module-servicenow](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-servicenow) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-backend-module-servicenow) |
 | [workspaces/global-header](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/global-header) | 1.45.2 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/global-header/backstage.json) |
-| [workspaces/nexus-repository-manager](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/nexus-repository-manager) | 1.48.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__nexus-repository-manager) |
 | [workspaces/roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.44.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__roadie-backstage-plugins) |
 | [workspaces/github-issues](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-issues) | 1.45.1 | :red_circle: |  |
 | [workspaces/gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/gitlab) | 1.42.5 | :red_circle: | [BS Version History](https://github.com/immobiliare/backstage-plugin-gitlab/commits/main/backstage.json) |
