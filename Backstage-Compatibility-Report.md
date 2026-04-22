@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.49.4`).
-33 incompatible workspaces, 14 of which are mandatory:
+32 incompatible workspaces, 14 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/github-actions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-actions) | 1.45.1 | :red_circle: |  |
@@ -29,7 +29,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/cost-management](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/cost-management) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/cost-management/backstage.json) |
 | [workspaces/kiali](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/kiali) | 1.45.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__kiali) |
 | [workspaces/aws-codebuild](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/aws-codebuild) | 1.43.1 | :white_circle: | [BS Version History](https://github.com/awslabs/backstage-plugins-for-aws/commits/main/backstage.json) |
-| [workspaces/theme](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/theme) | 1.45.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__theme) |
 | [workspaces/github-pull-requests-board](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-pull-requests-board) | 1.45.1 | :white_circle: |  |
 | [workspaces/acs](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.40.2 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
 | [workspaces/ai-integrations](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/ai-integrations) | 1.45.3 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/ai-integrations/backstage.json) |
