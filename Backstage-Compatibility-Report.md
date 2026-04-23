@@ -1,13 +1,12 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.49.4`).
-29 incompatible workspaces, 12 of which are mandatory:
+28 incompatible workspaces, 11 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/github-actions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-actions) | 1.45.1 | :red_circle: |  |
 | [workspaces/dynatrace](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace) | 1.48.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__dynatrace) |
 | [workspaces/scaffolder-relation-processor](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-relation-processor) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-relation-processor) |
-| [workspaces/backstage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.48.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__backstage) |
 | [workspaces/extensions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/extensions) | 1.45.2 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/extensions/backstage.json) |
 | [workspaces/pagerduty](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty) | 1.40.0 | :red_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugins/commits/main/backstage.json) |
 | [workspaces/scaffolder-backend-module-servicenow](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-servicenow) | 1.45.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-backend-module-servicenow) |
