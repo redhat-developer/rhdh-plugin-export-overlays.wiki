@@ -1,10 +1,9 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.49.4`).
-14 incompatible workspaces, 2 of which are mandatory:
+13 incompatible workspaces, 1 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
-| [workspaces/pagerduty](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty) | 1.40.0 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__pagerduty) |
 | [workspaces/gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/gitlab) | 1.42.5 | :red_circle: | [BS Version History](https://github.com/immobiliare/backstage-plugin-gitlab/commits/main/backstage.json) |
 | [workspaces/icon-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/icon-viewer) | 1.45.0 | :white_circle: | [BS Version History](https://github.com/proberaum/backstage-plugins/commits/main/workspaces/icon-viewer/backstage.json) |
 | [workspaces/mta](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mta) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/mta/backstage.json) |
