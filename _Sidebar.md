@@ -13,10 +13,11 @@
 * [Backstage Compatibility Report](Backstage-Compatibility-Report)
 * [Workspace Status Reports](Workspace-Status-Reports)
   * [main](main)
+  * [release-1.10](release-1.10)
   * [release-1.9](release-1.9)
 
 ### 📈 Stats
-* **64** workspaces
+* **65** workspaces
 * **11** with patches
 
 ### 🔗 External Resources
