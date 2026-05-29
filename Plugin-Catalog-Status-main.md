@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-05-28 20:55 UTC  
-**Source:** [main @ cf88fa1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-05-29 08:19 UTC  
+**Source:** [main @ c552b36](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26601597327)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26626368491)  
 
 ## Summary
 
 | Tier | Total | Passed | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|--------|----------------------------|-------------------------|
 | Supported | 58 | 57 | 1 | — | — |
-| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-cf88fa1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/899800118?tag=1.11-bs_1.49.4-cf88fa1) | [cf88fa1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/cf88fa13d9dcf1dd6db742bf301db3d11a54be04) |
+| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-c552b36](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index) | [cf88fa1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/cf88fa13d9dcf1dd6db742bf301db3d11a54be04) |
 
 ## Supported Catalog
 
@@ -19,7 +19,7 @@
 
 | Plugin | Package | Version | Failed Stage | Reason |
 |--------|---------|---------|--------------|--------|
-| [backstage-plugin-events-backend-module-gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-events-backend-module-gitlab.yaml) | `@backstage/plugin-events-backend-module-gitlab` | 0.3.10 | Registry Enrich | [Image not found in registry: quay.io/rhdh/backstage-plugin-events-backend-module-gitlab:1.11--0.3.10](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26601597327) |
+| [backstage-plugin-events-backend-module-gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-events-backend-module-gitlab.yaml) | `@backstage/plugin-events-backend-module-gitlab` | 0.3.10 | Registry Enrich | [Image not found in registry: quay.io/rhdh/backstage-plugin-events-backend-module-gitlab:1.11--0.3.10](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26626368491) |
 
 ### Passed (57)
 
