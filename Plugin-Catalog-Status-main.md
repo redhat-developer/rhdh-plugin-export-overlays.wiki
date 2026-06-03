@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-06-03 12:00 UTC  
-**Source:** [main @ 95216fb](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-06-03 18:22 UTC  
+**Source:** [main @ f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26883147478)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26904346850)  
 
 ## Summary
 
 | Tier | Total | Passed | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|--------|----------------------------|-------------------------|
-| Supported | 58 | 58 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-95216fb](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-95216fb) | [95216fb](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/95216fbb6d218dcf0f0f23599196858997ad4f9d) |
-| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-95216fb](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/913645022?tag=1.11-bs_1.49.4-95216fb) | [95216fb](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/95216fbb6d218dcf0f0f23599196858997ad4f9d) |
+| Supported | 58 | 58 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-f2928a5](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-f2928a5) | [f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/f2928a553ba883b03a1a2d24863e1c79cb5b1c72) |
+| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/914737804?tag=1.11-bs_1.49.4-f2928a5) | [f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/f2928a553ba883b03a1a2d24863e1c79cb5b1c72) |
 
 ## Supported Catalog
 
