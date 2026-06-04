@@ -1,21 +1,29 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-06-03 18:22 UTC  
-**Source:** [main @ f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-06-04 04:34 UTC  
+**Source:** [main @ da428dd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26904346850)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26930859920)  
 
 ## Summary
 
 | Tier | Total | Passed | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|--------|----------------------------|-------------------------|
-| Supported | 58 | 58 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-f2928a5](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-f2928a5) | [f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/f2928a553ba883b03a1a2d24863e1c79cb5b1c72) |
-| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/914737804?tag=1.11-bs_1.49.4-f2928a5) | [f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/f2928a553ba883b03a1a2d24863e1c79cb5b1c72) |
+| Supported | 58 | 55 | 3 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-da428dd](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-da428dd) | [f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/f2928a553ba883b03a1a2d24863e1c79cb5b1c72) |
+| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-da428dd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/915751511?tag=1.11-bs_1.49.4-da428dd) | [da428dd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/da428ddc6ac3e493a7beb8676fa035829bb3cbbe) |
 
 ## Supported Catalog
 
-### Passed (58)
+### Failed (3)
+
+| Plugin | Package | Version | Failed Stage | Reason |
+|--------|---------|---------|--------------|--------|
+| [red-hat-developer-hub-backstage-plugin-orchestrator](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator` | 5.7.13 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator:1.11--5.7.13](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26930859920) |
+| [red-hat-developer-hub-backstage-plugin-orchestrator-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-backend` | 8.9.5 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-backend:1.11--8.9.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26930859920) |
+| [red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets` | 1.10.8 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets:1.11--1.10.8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26930859920) |
+
+### Passed (55)
 
 | Plugin | Package | Version | OCI Reference |
 |--------|---------|---------|---------------|
@@ -68,10 +76,7 @@
 | [red-hat-developer-hub-backstage-plugin-homepage-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/homepage/metadata/red-hat-developer-hub-backstage-plugin-homepage-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-homepage-backend` | 0.1.1 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-homepage-backend:1.11--0.1.1](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-homepage-backend:1.11--0.1.1) |
 | [red-hat-developer-hub-backstage-plugin-lightspeed](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/lightspeed/metadata/red-hat-developer-hub-backstage-plugin-lightspeed.yaml) | `@red-hat-developer-hub/backstage-plugin-lightspeed` | 2.8.5 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-lightspeed:1.11--2.8.5](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-lightspeed:1.11--2.8.5) |
 | [red-hat-developer-hub-backstage-plugin-lightspeed-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/lightspeed/metadata/red-hat-developer-hub-backstage-plugin-lightspeed-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-lightspeed-backend` | 2.8.5 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-lightspeed-backend:1.11--2.8.5](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-lightspeed-backend:1.11--2.8.5) |
-| [red-hat-developer-hub-backstage-plugin-orchestrator](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator` | 5.7.12 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator:1.11--5.7.12](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator:1.11--5.7.12) |
-| [red-hat-developer-hub-backstage-plugin-orchestrator-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-backend` | 8.9.4 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-backend:1.11--8.9.4](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-backend:1.11--8.9.4) |
 | [red-hat-developer-hub-backstage-plugin-orchestrator-backend-module-loki](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-backend-module-loki.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-backend-module-loki` | 1.2.6 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-backend-module-loki:1.11--1.2.6](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-backend-module-loki:1.11--1.2.6) |
-| [red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets` | 1.10.7 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets:1.11--1.10.7](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets:1.11--1.10.7) |
 | [red-hat-developer-hub-backstage-plugin-quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/quickstart/metadata/red-hat-developer-hub-backstage-plugin-quickstart.yaml) | `@red-hat-developer-hub/backstage-plugin-quickstart` | 1.9.6 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-quickstart:1.11--1.9.6](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-quickstart:1.11--1.9.6) |
 | [red-hat-developer-hub-backstage-plugin-scaffolder-backend-module-orchestrator](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-scaffolder-backend-module-orchestrator.yaml) | `@red-hat-developer-hub/backstage-plugin-scaffolder-backend-module-orchestrator` | 1.5.4 | [quay.io/rhdh/red-hat-developer-hub-backstage-plugin-scaffolder-backend-module-orchestrator:1.11--1.5.4](https://quay.io/rhdh/red-hat-developer-hub-backstage-plugin-scaffolder-backend-module-orchestrator:1.11--1.5.4) |
 | [roadiehq-backstage-plugin-argo-cd-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-argo-cd-backend.yaml) | `@roadiehq/backstage-plugin-argo-cd-backend` | 4.8.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-argo-cd-backend:bs_1.49.4__4.8.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-argo-cd-backend/913286513?tag=bs_1.49.4__4.8.0) |
