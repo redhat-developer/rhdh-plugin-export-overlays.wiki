@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-06-04 14:59 UTC  
-**Source:** [main @ 9c54dfa](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-06-04 19:38 UTC  
+**Source:** [main @ 8a4b017](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26959756201)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26974944182)  
 
 ## Summary
 
 | Tier | Total | Passed | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|--------|----------------------------|-------------------------|
-| Supported | 58 | 55 | 3 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-9c54dfa](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-9c54dfa) | [f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/f2928a553ba883b03a1a2d24863e1c79cb5b1c72) |
-| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-9c54dfa](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/917400269?tag=1.11-bs_1.49.4-9c54dfa) | [9c54dfa](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/9c54dfa76a740778f7d6a9161b71af78b025c93c) |
+| Supported | 58 | 55 | 3 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-8a4b017](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-8a4b017) | [f2928a5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/f2928a553ba883b03a1a2d24863e1c79cb5b1c72) |
+| Community | 38 | 38 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-8a4b017](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/918098376?tag=1.11-bs_1.49.4-8a4b017) | [8a4b017](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/8a4b017f58df041aca2b3eb78a0d588e379ddc0d) |
 
 ## Supported Catalog
 
@@ -19,9 +19,9 @@
 
 | Plugin | Package | Version | Failed Stage | Reason |
 |--------|---------|---------|--------------|--------|
-| [red-hat-developer-hub-backstage-plugin-orchestrator](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator` | 5.7.13 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator:1.11--5.7.13](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26959756201) |
-| [red-hat-developer-hub-backstage-plugin-orchestrator-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-backend` | 8.9.5 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-backend:1.11--8.9.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26959756201) |
-| [red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets` | 1.10.8 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets:1.11--1.10.8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26959756201) |
+| [red-hat-developer-hub-backstage-plugin-orchestrator](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator` | 5.7.13 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator:1.11--5.7.13](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26974944182) |
+| [red-hat-developer-hub-backstage-plugin-orchestrator-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-backend` | 8.9.5 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-backend:1.11--8.9.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26974944182) |
+| [red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/orchestrator/metadata/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets.yaml) | `@red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets` | 1.10.8 | Registry Enrich | [Image not found in registry: quay.io/rhdh/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets:1.11--1.10.8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/26974944182) |
 
 ### Passed (55)
 
