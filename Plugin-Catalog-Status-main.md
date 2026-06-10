@@ -1,21 +1,29 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-06-10 19:03 UTC  
-**Source:** [main @ dbe4f9c](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-06-10 19:16 UTC  
+**Source:** [main @ 22b0be9](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/27299244903)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/27299996268)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | Excluded | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|----------|--------|----------------------------|-------------------------|
-| Supported | 58 | 58 | 0 | 0 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-dbe4f9c](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-dbe4f9c) | [dbe4f9c](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/dbe4f9c5b7fe654835571d37cbf2f11370c1672e) |
-| Community | 39 | 39 | 0 | 0 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-dbe4f9c](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/933785248?tag=1.11-bs_1.49.4-dbe4f9c) | [dbe4f9c](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/dbe4f9c5b7fe654835571d37cbf2f11370c1672e) |
+| Supported | 58 | 58 | 1 | 0 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-22b0be9](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-22b0be9) | [dbe4f9c](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/dbe4f9c5b7fe654835571d37cbf2f11370c1672e) |
+| Community | 39 | 39 | 0 | 0 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-22b0be9](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/933818089?tag=1.11-bs_1.49.4-22b0be9) | [22b0be9](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/22b0be9dfb5ccff390aa84f52c5b010e05782eb6) |
 
 ## Supported Catalog
 
-### Passed (58)
+### ⚠️ [Outdated](#plugin-marked-as-outdated) (1)
+
+> These plugins are using an older published tag because the requested version was not found in the registry.
+
+| Plugin | Package | Requested Tag | Resolved Tag | OCI Reference |
+|--------|---------|---------------|--------------|---------------|
+| [red-hat-developer-hub-backstage-plugin-global-header](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/global-header/metadata/red-hat-developer-hub-backstage-plugin-global-header.yaml) | `@red-hat-developer-hub/backstage-plugin-global-header` | `bs_1.49.4__1.21.6` | `bs_1.49.4__1.21.5` | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-global-header:bs_1.49.4__1.21.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-global-header) |
+
+### Passed (57)
 
 | Plugin | Package | Version | OCI Reference |
 |--------|---------|---------|---------------|
@@ -64,7 +72,6 @@
 | [red-hat-developer-hub-backstage-plugin-extensions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/extensions/metadata/red-hat-developer-hub-backstage-plugin-extensions.yaml) | `@red-hat-developer-hub/backstage-plugin-extensions` | 0.17.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-extensions:bs_1.49.4__0.17.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-extensions/932553702?tag=bs_1.49.4__0.17.1) |
 | [red-hat-developer-hub-backstage-plugin-extensions-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/extensions/metadata/red-hat-developer-hub-backstage-plugin-extensions-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-extensions-backend` | 0.17.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-extensions-backend:bs_1.49.4__0.17.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-extensions-backend/932555248?tag=bs_1.49.4__0.17.1) |
 | [red-hat-developer-hub-backstage-plugin-global-floating-action-button](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/global-floating-action-button/metadata/red-hat-developer-hub-backstage-plugin-global-floating-action-button.yaml) | `@red-hat-developer-hub/backstage-plugin-global-floating-action-button` | 1.9.3 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-global-floating-action-button:bs_1.49.4__1.9.3](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-global-floating-action-button/913288662?tag=bs_1.49.4__1.9.3) |
-| [red-hat-developer-hub-backstage-plugin-global-header](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/global-header/metadata/red-hat-developer-hub-backstage-plugin-global-header.yaml) | `@red-hat-developer-hub/backstage-plugin-global-header` | 1.21.5 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-global-header:bs_1.49.4__1.21.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-global-header/932549108?tag=bs_1.49.4__1.21.5) |
 | [red-hat-developer-hub-backstage-plugin-homepage-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/homepage/metadata/red-hat-developer-hub-backstage-plugin-homepage-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-homepage-backend` | 0.1.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-homepage-backend:bs_1.49.4__0.1.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-homepage-backend/932551567?tag=bs_1.49.4__0.1.1) |
 | [red-hat-developer-hub-backstage-plugin-lightspeed](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/lightspeed/metadata/red-hat-developer-hub-backstage-plugin-lightspeed.yaml) | `@red-hat-developer-hub/backstage-plugin-lightspeed` | 2.9.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-lightspeed:bs_1.49.4__2.9.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-lightspeed/918142055?tag=bs_1.49.4__2.9.0) |
 | [red-hat-developer-hub-backstage-plugin-lightspeed-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/lightspeed/metadata/red-hat-developer-hub-backstage-plugin-lightspeed-backend.yaml) | `@red-hat-developer-hub/backstage-plugin-lightspeed-backend` | 2.9.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-lightspeed-backend:bs_1.49.4__2.9.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-lightspeed-backend/918143232?tag=bs_1.49.4__2.9.0) |
@@ -178,4 +185,4 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/27299244903)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/27299996268)*
