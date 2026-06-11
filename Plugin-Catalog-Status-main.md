@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-06-11 14:14 UTC  
-**Source:** [main @ dcd85bb](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-06-11 17:45 UTC  
+**Source:** [main @ 1a4c539](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.49.4 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/27352923127)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/27366117156)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | Excluded | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|----------|--------|----------------------------|-------------------------|
-| Supported | 58 | 58 | 0 | 0 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-dcd85bb](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-dcd85bb) | [dcd85bb](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/dcd85bb9a0f65d5a65a6b5ddc58141682be49817) |
-| Community | 39 | 38 | 0 | 0 | 1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-dcd85bb](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/936357958?tag=1.11-bs_1.49.4-dcd85bb) | [b1fda1a](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/b1fda1acc104f29107b3ba914a878bf28d74292f) |
+| Supported | 58 | 58 | 0 | 0 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-1a4c539](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.49.4-1a4c539) | [1a4c539](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/1a4c5395fdbd464adf376f769c70cfc6a1535282) |
+| Community | 39 | 39 | 0 | 0 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.49.4-1a4c539](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/937006859?tag=1.11-bs_1.49.4-1a4c539) | [1a4c539](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/1a4c5395fdbd464adf376f769c70cfc6a1535282) |
 
 ## Supported Catalog
 
@@ -80,13 +80,7 @@
 
 ## Community Catalog
 
-### Failed (1)
-
-| Plugin | Package | Version | Failed Stage | Reason |
-|--------|---------|---------|--------------|--------|
-| [roadiehq-backstage-plugin-github-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-github-insights.yaml) | `@roadiehq/backstage-plugin-github-insights` | 3.5.0 | Catalog Index Generation | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-insights:bs_1.49.4__3.5.0](#image-not-found-in-registry) |
-
-### Passed (38)
+### Passed (39)
 
 | Plugin | Package | Version | OCI Reference |
 |--------|---------|---------|---------------|
@@ -123,6 +117,7 @@
 | [pagerduty-backstage-plugin-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/pagerduty/metadata/pagerduty-backstage-plugin-backend.yaml) | `@pagerduty/backstage-plugin-backend` | 0.12.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin-backend:bs_1.49.4__0.12.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fpagerduty-backstage-plugin-backend/913284413?tag=bs_1.49.4__0.12.0) |
 | [roadiehq-backstage-plugin-argo-cd-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-argo-cd-backend.yaml) | `@roadiehq/backstage-plugin-argo-cd-backend` | 4.8.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-argo-cd-backend:bs_1.49.4__4.8.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-argo-cd-backend/932549655?tag=bs_1.49.4__4.8.0) |
 | [roadiehq-backstage-plugin-datadog](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-datadog.yaml) | `@roadiehq/backstage-plugin-datadog` | 2.7.2 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-datadog:bs_1.49.4__2.7.2](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-datadog/932553283?tag=bs_1.49.4__2.7.2) |
+| [roadiehq-backstage-plugin-github-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-github-insights.yaml) | `@roadiehq/backstage-plugin-github-insights` | 3.5.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-insights:bs_1.49.4__3.5.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-github-insights/932555108?tag=bs_1.49.4__3.5.0) |
 | [roadiehq-backstage-plugin-github-pull-requests](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-github-pull-requests.yaml) | `@roadiehq/backstage-plugin-github-pull-requests` | 3.7.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-pull-requests:bs_1.49.4__3.7.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-github-pull-requests/932556686?tag=bs_1.49.4__3.7.0) |
 | [roadiehq-backstage-plugin-jira](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-jira.yaml) | `@roadiehq/backstage-plugin-jira` | 2.14.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-jira:bs_1.49.4__2.14.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-jira/932557655?tag=bs_1.49.4__2.14.0) |
 | [roadiehq-backstage-plugin-security-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-security-insights.yaml) | `@roadiehq/backstage-plugin-security-insights` | 3.3.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-security-insights:bs_1.49.4__3.3.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-security-insights/932559227?tag=bs_1.49.4__3.3.1) |
@@ -183,4 +178,4 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/27352923127)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/27366117156)*
