@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.52.0`).
-64 incompatible workspaces, 36 of which are mandatory:
+63 incompatible workspaces, 36 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
@@ -13,7 +13,7 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/dynatrace](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__dynatrace) |
 | [workspaces/topology](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/topology) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__topology) |
 | [workspaces/scaffolder-relation-processor](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-relation-processor) | 1.49.3 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/scaffolder-relation-processor/backstage.json) |
-| [workspaces/backstage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.49.4 | :red_circle: |  |
+| [workspaces/backstage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.49.4 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__backstage) |
 | [workspaces/homepage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/homepage) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__homepage) |
 | [workspaces/jenkins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/jenkins) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__jenkins) |
 | [workspaces/analytics](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/analytics) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__analytics) |
@@ -52,7 +52,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/kiali](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/kiali) | 1.45.3 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/kiali/backstage.json) |
 | [workspaces/servicenow](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/servicenow) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__servicenow) |
 | [workspaces/backstage-plugins-for-aws](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage-plugins-for-aws) | 1.43.1 | :white_circle: | [BS Version History](https://github.com/awslabs/backstage-plugins-for-aws/commits/main/backstage.json) |
-| [workspaces/todo](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/todo) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__todo) |
 | [workspaces/multi-source-security-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/multi-source-security-viewer) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__multi-source-security-viewer) |
 | [workspaces/konflux](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/konflux) | 1.49.4 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/konflux/backstage.json) |
 | [workspaces/mcp-integrations](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mcp-integrations) | 1.49.4 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/mcp-integrations/backstage.json) |
