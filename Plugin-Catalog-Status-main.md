@@ -1,21 +1,27 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-06-29 10:47 UTC  
-**Source:** [main @ 53b6e64](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-06-29 12:28 UTC  
+**Source:** [main @ 72b2ac9](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.52.0 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/28366377841)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/28371953921)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | Excluded | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|----------|--------|----------------------------|-------------------------|
-| Supported | 58 | 1 | 0 | 57 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-53b6e64](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-53b6e64) | [53b6e64](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/53b6e64135175fc8c0daa948e514a35d030cfd23) |
-| Community | 39 | 0 | 0 | 35 | 4 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.52.0-53b6e64](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/984247642?tag=1.11-bs_1.52.0-53b6e64) | [84c7442](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/84c74425b6858f069315207e4553ea8f869c16ae) |
+| Supported | 58 | 1 | 0 | 56 | 1 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-72b2ac9](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-72b2ac9) | [53b6e64](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/53b6e64135175fc8c0daa948e514a35d030cfd23) |
+| Community | 39 | 4 | 0 | 35 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.52.0-72b2ac9](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/984547328?tag=1.11-bs_1.52.0-72b2ac9) | [72b2ac9](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/72b2ac9aa76d9691fbf65c6bb69e32a8b45daf4f) |
 
 ## Supported Catalog
 
-### ⚠️ [Backstage Version Mismatch](#backstage-version-mismatch) (57)
+### Failed (1)
+
+| Plugin | Package | Version | Failed Stage | Reason |
+|--------|---------|---------|--------------|--------|
+| [backstage-community-plugin-catalog-backend-module-pingidentity](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/pingidentity/metadata/backstage-community-plugin-catalog-backend-module-pingidentity.yaml) | `@backstage-community/plugin-catalog-backend-module-pingidentity` | 0.13.0 | Image Metadata Fetch | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-catalog-backend-module-pingidentity:bs_1.52.0__0.13.0](#image-not-found-in-registry) |
+
+### ⚠️ [Backstage Version Mismatch](#backstage-version-mismatch) (56)
 
 > These plugins were excluded because their workspace targets an older Backstage minor version.
 > To resolve, try running `/update-commit` on their workspace PR (if it exists) or add a `backstage.json` override if no commit exists that updates the version.
@@ -25,7 +31,6 @@
 | [backstage-community-plugin-acr](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/acr/metadata/backstage-community-plugin-acr.yaml) | `@backstage-community/plugin-acr` | [acr](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acr) | 1.52.0 | 1.49.2 |
 | [backstage-community-plugin-analytics-provider-segment](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/analytics/metadata/backstage-community-plugin-analytics-provider-segment.yaml) | `@backstage-community/plugin-analytics-provider-segment` | [analytics](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/analytics) | 1.52.0 | 1.49.2 |
 | [backstage-community-plugin-catalog-backend-module-keycloak](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/keycloak/metadata/backstage-community-plugin-catalog-backend-module-keycloak.yaml) | `@backstage-community/plugin-catalog-backend-module-keycloak` | [keycloak](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/keycloak) | 1.52.0 | 1.49.3 |
-| [backstage-community-plugin-catalog-backend-module-pingidentity](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/pingidentity/metadata/backstage-community-plugin-catalog-backend-module-pingidentity.yaml) | `@backstage-community/plugin-catalog-backend-module-pingidentity` | [pingidentity](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/pingidentity) | 1.52.0 | 1.49.3 |
 | [backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-relation-processor/metadata/backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor.yaml) | `@backstage-community/plugin-catalog-backend-module-scaffolder-relation-processor` | [scaffolder-relation-processor](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-relation-processor) | 1.52.0 | 1.49.3 |
 | [backstage-community-plugin-quay](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay.yaml) | `@backstage-community/plugin-quay` | [quay](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quay) | 1.52.0 | 1.49.2 |
 | [backstage-community-plugin-quay-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-quay-backend.yaml) | `@backstage-community/plugin-quay-backend` | [quay](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quay) | 1.52.0 | 1.49.2 |
@@ -88,15 +93,6 @@
 
 ## Community Catalog
 
-### Failed (4)
-
-| Plugin | Package | Version | Failed Stage | Reason |
-|--------|---------|---------|--------------|--------|
-| [backstage-community-plugin-3scale-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/3scale/metadata/backstage-community-plugin-3scale-backend.yaml) | `@backstage-community/plugin-3scale-backend` | 3.15.0 | Image Metadata Fetch | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-3scale-backend:bs_1.52.0__3.15.0](#image-not-found-in-registry) |
-| [backstage-community-plugin-dynatrace](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/dynatrace/metadata/backstage-community-plugin-dynatrace.yaml) | `@backstage-community/plugin-dynatrace` | 10.21.0 | Image Metadata Fetch | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-dynatrace:bs_1.52.0__10.21.0](#image-not-found-in-registry) |
-| [backstage-community-plugin-jfrog-artifactory](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/jfrog-artifactory/metadata/backstage-community-plugin-jfrog-artifactory.yaml) | `@backstage-community/plugin-jfrog-artifactory` | 1.30.0 | Image Metadata Fetch | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jfrog-artifactory:bs_1.52.0__1.30.0](#image-not-found-in-registry) |
-| [backstage-community-plugin-lighthouse](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/lighthouse/metadata/backstage-community-plugin-lighthouse.yaml) | `@backstage-community/plugin-lighthouse` | 0.24.0 | Image Metadata Fetch | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-lighthouse:bs_1.52.0__0.24.0](#image-not-found-in-registry) |
-
 ### ⚠️ [Backstage Version Mismatch](#backstage-version-mismatch) (35)
 
 > These plugins were excluded because their workspace targets an older Backstage minor version.
@@ -139,6 +135,15 @@
 | [roadiehq-backstage-plugin-security-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-security-insights.yaml) | `@roadiehq/backstage-plugin-security-insights` | [roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.52.0 | 1.49.4 |
 | [roadiehq-scaffolder-backend-argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-argocd.yaml) | `@roadiehq/scaffolder-backend-argocd` | [roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.52.0 | 1.49.4 |
 | [roadiehq-scaffolder-backend-module-utils](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-module-utils.yaml) | `@roadiehq/scaffolder-backend-module-utils` | [roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.52.0 | 1.49.4 |
+
+### Passed (4)
+
+| Plugin | Package | Version | OCI Reference |
+|--------|---------|---------|---------------|
+| [backstage-community-plugin-3scale-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/3scale/metadata/backstage-community-plugin-3scale-backend.yaml) | `@backstage-community/plugin-3scale-backend` | 3.15.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-3scale-backend:bs_1.52.0__3.15.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-3scale-backend/984252212?tag=bs_1.52.0__3.15.0) |
+| [backstage-community-plugin-dynatrace](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/dynatrace/metadata/backstage-community-plugin-dynatrace.yaml) | `@backstage-community/plugin-dynatrace` | 10.21.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-dynatrace:bs_1.52.0__10.21.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-dynatrace/984252684?tag=bs_1.52.0__10.21.0) |
+| [backstage-community-plugin-jfrog-artifactory](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/jfrog-artifactory/metadata/backstage-community-plugin-jfrog-artifactory.yaml) | `@backstage-community/plugin-jfrog-artifactory` | 1.30.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jfrog-artifactory:bs_1.52.0__1.30.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-jfrog-artifactory/984252147?tag=bs_1.52.0__1.30.0) |
+| [backstage-community-plugin-lighthouse](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/lighthouse/metadata/backstage-community-plugin-lighthouse.yaml) | `@backstage-community/plugin-lighthouse` | 0.24.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-lighthouse:bs_1.52.0__0.24.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-lighthouse/984253238?tag=bs_1.52.0__0.24.0) |
 
 
 ## Troubleshooting
@@ -194,4 +199,4 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/28366377841)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/28371953921)*
