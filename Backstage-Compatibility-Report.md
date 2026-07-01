@@ -1,12 +1,11 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.52.0`).
-51 incompatible workspaces, 26 of which are mandatory:
+50 incompatible workspaces, 25 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
 | [workspaces/sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/sonarqube) | 1.49.3 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/sonarqube/backstage.json) |
-| [workspaces/quay](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quay) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quay) |
 | [workspaces/argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/argocd) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__argocd) |
 | [workspaces/scaffolder-relation-processor](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-relation-processor) | 1.49.3 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/scaffolder-relation-processor/backstage.json) |
 | [workspaces/backstage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.49.4 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__backstage) |
