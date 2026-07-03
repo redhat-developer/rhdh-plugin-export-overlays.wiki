@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-07-03 12:03 UTC  
-**Source:** [main @ d9d0991](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-07-03 12:27 UTC  
+**Source:** [main @ 1736dd6](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.52.0 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/28659195408)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/28660434419)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | Excluded | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|----------|--------|----------------------------|-------------------------|
-| Supported | 58 | 9 | 0 | 49 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-d9d0991](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-d9d0991) | [d9d0991](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/d9d099131014e8cf3b432e654bd29aa6a8ee265e) |
-| Community | 39 | 13 | 0 | 26 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.52.0-d9d0991](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/997940928?tag=1.11-bs_1.52.0-d9d0991) | [d9d0991](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/d9d099131014e8cf3b432e654bd29aa6a8ee265e) |
+| Supported | 58 | 9 | 0 | 49 | 0 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-1736dd6](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-1736dd6) | [1736dd6](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/1736dd68cfe015f61c67f19aaa7ae2ae70a545e6) |
+| Community | 39 | 13 | 0 | 25 | 1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.52.0-1736dd6](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/998008627?tag=1.11-bs_1.52.0-1736dd6) | [d9d0991](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/d9d099131014e8cf3b432e654bd29aa6a8ee265e) |
 
 ## Supported Catalog
 
@@ -88,7 +88,13 @@
 
 ## Community Catalog
 
-### ⚠️ [Backstage Version Mismatch](#backstage-version-mismatch) (26)
+### Failed (1)
+
+| Plugin | Package | Version | Failed Stage | Reason |
+|--------|---------|---------|--------------|--------|
+| [backstage-community-plugin-nexus-repository-manager](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/nexus-repository-manager/metadata/backstage-community-plugin-nexus-repository-manager.yaml) | `@backstage-community/plugin-nexus-repository-manager` | 1.25.0 | Image Metadata Fetch | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-nexus-repository-manager:bs_1.52.0__1.25.0](#image-not-found-in-registry) |
+
+### ⚠️ [Backstage Version Mismatch](#backstage-version-mismatch) (25)
 
 > These plugins were excluded because their workspace targets an older Backstage minor version.
 > To resolve, try running `/update-commit` on their workspace PR (if it exists) or add a `backstage.json` override if no commit exists that updates the version.
@@ -97,7 +103,6 @@
 |--------|---------|-----------|----------|-------|
 | [backstage-community-plugin-argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/argocd/metadata/backstage-community-plugin-argocd.yaml) | `@backstage-community/plugin-argocd` | [argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/argocd) | 1.52.0 | 1.49.2 |
 | [backstage-community-plugin-argocd-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/argocd/metadata/backstage-community-plugin-argocd-backend.yaml) | `@backstage-community/plugin-argocd-backend` | [argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/argocd) | 1.52.0 | 1.49.2 |
-| [backstage-community-plugin-nexus-repository-manager](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/nexus-repository-manager/metadata/backstage-community-plugin-nexus-repository-manager.yaml) | `@backstage-community/plugin-nexus-repository-manager` | [nexus-repository-manager](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/nexus-repository-manager) | 1.52.0 | 1.49.2 |
 | [backstage-community-plugin-scaffolder-backend-module-servicenow](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-servicenow/metadata/backstage-community-plugin-scaffolder-backend-module-servicenow.yaml) | `@backstage-community/plugin-scaffolder-backend-module-servicenow` | [scaffolder-backend-module-servicenow](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-servicenow) | 1.52.0 | 1.49.3 |
 | [backstage-community-plugin-scaffolder-backend-module-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-sonarqube/metadata/backstage-community-plugin-scaffolder-backend-module-sonarqube.yaml) | `@backstage-community/plugin-scaffolder-backend-module-sonarqube` | [scaffolder-backend-module-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-sonarqube) | 1.52.0 | 1.49.3 |
 | [backstage-community-plugin-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/sonarqube/metadata/backstage-community-plugin-sonarqube.yaml) | `@backstage-community/plugin-sonarqube` | [sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/sonarqube) | 1.52.0 | 1.49.3 |
@@ -194,4 +199,4 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/28659195408)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/28660434419)*
