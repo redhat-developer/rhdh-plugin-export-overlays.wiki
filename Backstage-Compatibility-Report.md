@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.52.0`).
-42 incompatible workspaces, 19 of which are mandatory:
+41 incompatible workspaces, 19 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.49.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
@@ -40,7 +40,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/bookmarks](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/bookmarks) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__bookmarks) |
 | [workspaces/theme](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/theme) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__theme) |
 | [workspaces/acs](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.49.4 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
-| [workspaces/ai-integrations](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/ai-integrations) | 1.45.3 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/ai-integrations/backstage.json) |
 | [workspaces/tech-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/tech-insights) | 1.47.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__tech-insights) |
 | [workspaces/x2a](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/x2a) | 1.45.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__x2a) |
 | [workspaces/env-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/env-viewer) | 1.48.3 | :white_circle: | [BS Version History](https://github.com/proberaum/backstage-plugins/commits/main/workspaces/env-viewer/backstage.json) |
