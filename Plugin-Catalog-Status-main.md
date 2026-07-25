@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-07-24 13:15 UTC  
-**Source:** [main @ ea60426](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-07-25 08:30 UTC  
+**Source:** [main @ 1108c3f](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.52.0 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/30096025647)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/30151106016)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | BS Mismatch | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|-------------|--------|----------------------------|-------------------------|
-| Supported | 59 | 44 | 0 | 1 | 11 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-ea60426](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-ea60426) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
-| Community | 48 | 35 | 0 | 12 | 13 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.52.0-ea60426](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1063442036?tag=1.11-bs_1.52.0-ea60426) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
+| Supported | 59 | 44 | 0 | 1 | 11 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-1108c3f](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-1108c3f) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
+| Community | 48 | 35 | 0 | 12 | 13 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.52.0-1108c3f](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1065610173?tag=1.11-bs_1.52.0-1108c3f) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
 
 ## Supported Catalog
 
@@ -19,7 +19,7 @@
 
 | Plugin | Package | Version | Failed Stage | Reason |
 |--------|---------|---------|--------------|--------|
-| [backstage-community-plugin-analytics-provider-segment](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/analytics/metadata/backstage-community-plugin-analytics-provider-segment.yaml) | `@backstage-community/plugin-analytics-provider-segment` | 1.27.0 | Catalog Index Generation | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-analytics-provider-segment:bs_1.49.2__1.27.0](#image-not-found-in-registry) |
+| [backstage-community-plugin-analytics-provider-segment](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/analytics/metadata/backstage-community-plugin-analytics-provider-segment.yaml) | `@backstage-community/plugin-analytics-provider-segment` | 1.30.0 | Catalog Index Generation | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-analytics-provider-segment:bs_1.52.0__1.30.0](#image-not-found-in-registry) |
 | [backstage-community-plugin-catalog-backend-module-keycloak](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/keycloak/metadata/backstage-community-plugin-catalog-backend-module-keycloak.yaml) | `@backstage-community/plugin-catalog-backend-module-keycloak` | 3.19.2 | Catalog Index Generation | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-catalog-backend-module-keycloak:bs_1.49.3__3.19.2](#image-not-found-in-registry) |
 | [backstage-community-plugin-scaffolder-backend-module-kubernetes](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-kubernetes/metadata/backstage-community-plugin-scaffolder-backend-module-kubernetes.yaml) | `@backstage-community/plugin-scaffolder-backend-module-kubernetes` | 2.17.1 | Catalog Index Generation | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-kubernetes:bs_1.49.3__2.17.1](#image-not-found-in-registry) |
 | [red-hat-developer-hub-backstage-plugin-adoption-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/adoption-insights/metadata/red-hat-developer-hub-backstage-plugin-adoption-insights.yaml) | `@red-hat-developer-hub/backstage-plugin-adoption-insights` | 0.8.3 | Catalog Index Generation | [Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-adoption-insights:bs_1.49.3__0.8.3](#image-not-found-in-registry) |
@@ -210,4 +210,4 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/30096025647)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/30151106016)*
