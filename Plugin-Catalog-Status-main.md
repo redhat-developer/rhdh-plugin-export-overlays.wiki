@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-07-30 22:22 UTC  
-**Source:** [main @ d36faa5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-07-31 05:32 UTC  
+**Source:** [main @ e073ee5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.52.0 | **RHDH:** 1.11  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/30586718422)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/30606965870)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | BS Mismatch | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|-------------|--------|----------------------------|-------------------------|
-| Supported | 63 | 56 | 0 | 1 | 3 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-d36faa5](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-d36faa5) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
-| Community | 48 | 36 | 0 | 12 | 12 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.52.0-d36faa5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1083823863?tag=1.11-bs_1.52.0-d36faa5) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
+| Supported | 63 | 56 | 0 | 1 | 3 | [quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-e073ee5](https://quay.io/rhdh-community/plugin-catalog-index:1.11-bs_1.52.0-e073ee5) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
+| Community | 48 | 36 | 1 | 12 | 12 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:1.11-bs_1.52.0-e073ee5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1084568546?tag=1.11-bs_1.52.0-e073ee5) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
 
 ## Supported Catalog
 
@@ -131,7 +131,15 @@
 | [roadiehq-scaffolder-backend-argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-argocd.yaml) | `@roadiehq/scaffolder-backend-argocd` | [roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.52.0 | 1.49.4 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-argocd:bs_1.49.4__1.8.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-argocd/932560201?tag=bs_1.49.4__1.8.1) |
 | [roadiehq-scaffolder-backend-module-utils](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-module-utils.yaml) | `@roadiehq/scaffolder-backend-module-utils` | [roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.52.0 | 1.49.4 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-utils:bs_1.49.4__4.1.2](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-module-utils/932561899?tag=bs_1.49.4__4.1.2) |
 
-### Passed (24)
+### ⚠️ [Outdated](#plugin-marked-as-outdated) (1)
+
+> These plugins are using an older published tag because the requested version was not found in the registry.
+
+| Plugin | Package | Requested Tag | Resolved Tag | OCI Reference |
+|--------|---------|---------------|--------------|---------------|
+| [backstage-community-plugin-tekton](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/tekton/metadata/backstage-community-plugin-tekton.yaml) | `@backstage-community/plugin-tekton` | `bs_1.52.0__3.40.1` | `bs_1.52.0__3.40.0` | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tekton:bs_1.52.0__3.40.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-tekton/1083225308?tag=bs_1.52.0__3.40.0) |
+
+### Passed (23)
 
 | Plugin | Package | Version | OCI Reference |
 |--------|---------|---------|---------------|
@@ -152,7 +160,6 @@
 | [backstage-community-plugin-scaffolder-backend-module-quay](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/quay/metadata/backstage-community-plugin-scaffolder-backend-module-quay.yaml) | `@backstage-community/plugin-scaffolder-backend-module-quay` | 2.21.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay:bs_1.52.0__2.21.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-scaffolder-backend-module-quay/1083222451?tag=bs_1.52.0__2.21.0) |
 | [backstage-community-plugin-scaffolder-backend-module-servicenow](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-servicenow/metadata/backstage-community-plugin-scaffolder-backend-module-servicenow.yaml) | `@backstage-community/plugin-scaffolder-backend-module-servicenow` | 2.16.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-servicenow:bs_1.52.0__2.16.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-scaffolder-backend-module-servicenow/1083218719?tag=bs_1.52.0__2.16.0) |
 | [backstage-community-plugin-scaffolder-backend-module-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/scaffolder-backend-module-sonarqube/metadata/backstage-community-plugin-scaffolder-backend-module-sonarqube.yaml) | `@backstage-community/plugin-scaffolder-backend-module-sonarqube` | 2.16.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-sonarqube:bs_1.52.0__2.16.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-scaffolder-backend-module-sonarqube/1083219096?tag=bs_1.52.0__2.16.0) |
-| [backstage-community-plugin-tekton](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/tekton/metadata/backstage-community-plugin-tekton.yaml) | `@backstage-community/plugin-tekton` | 3.40.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tekton:bs_1.52.0__3.40.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-tekton/1083225308?tag=bs_1.52.0__3.40.0) |
 | [backstage-plugin-catalog-backend-module-bitbucket-cloud](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-bitbucket-cloud.yaml) | `@backstage/plugin-catalog-backend-module-bitbucket-cloud` | 0.5.12 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-cloud:bs_1.52.0__0.5.12](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-bitbucket-cloud/1083282537?tag=bs_1.52.0__0.5.12) |
 | [backstage-plugin-catalog-backend-module-bitbucket-server](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-bitbucket-server.yaml) | `@backstage/plugin-catalog-backend-module-bitbucket-server` | 0.5.12 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-server:bs_1.52.0__0.5.12](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-bitbucket-server/1083283980?tag=bs_1.52.0__0.5.12) |
 | [backstage-plugin-scaffolder-backend-module-azure](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-scaffolder-backend-module-azure.yaml) | `@backstage/plugin-scaffolder-backend-module-azure` | 0.2.22 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-azure:bs_1.52.0__0.2.22](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-scaffolder-backend-module-azure/1083372774?tag=bs_1.52.0__0.2.22) |
@@ -214,4 +221,4 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/30586718422)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/30606965870)*
