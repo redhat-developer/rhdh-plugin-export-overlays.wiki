@@ -41,6 +41,7 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 ## Status & Reports
 
 - [Backstage Compatibility Report](Backstage-Compatibility-Report) - Current compatibility status across workspaces
+- [NFS Readiness Report](NFS-Readiness-Report) - Status of NFS adoption for plugins included in catalog
 
 ## External Resources
 
