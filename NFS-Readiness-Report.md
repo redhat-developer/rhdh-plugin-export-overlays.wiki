@@ -1,6 +1,6 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-08-12 13:46 UTC
+**Generated:** 2026-08-13 19:41 UTC
 
 ### Summary
 
@@ -9,9 +9,8 @@
 | :green_circle: nfs-ready | 42 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
-| :red_circle: no-features | 31 | `backstage.features` field absent or empty in OCI artifact |
-| :blue_circle: baked-in | 1 | Ships inside the RHDH container image (local path, not OCI) |
-| :purple_circle: external-registry | 1 | Hosted on a non-GHCR registry (cannot inspect) |
+| :red_circle: no-features | 32 | `backstage.features` field absent or empty in OCI artifact |
+| :large_blue_circle: baked-in | 1 | Ships inside the RHDH container image (local path, not OCI) |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
 | — backend-only | 109 | Backend plugin (not applicable) |
 
@@ -23,7 +22,7 @@
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
-| @red-hat-developer-hub/backstage-plugin-extensions | extensions | :blue_circle: baked-in | — |
+| @red-hat-developer-hub/backstage-plugin-extensions | extensions | :large_blue_circle: baked-in | — |
 | @red-hat-developer-hub/backstage-plugin-adoption-insights | adoption-insights | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./adoption-insights-translations-module` → @backstage/FrontendModule |
 | @backstage-community/plugin-analytics-provider-segment | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-auth | app-defaults | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
@@ -77,7 +76,6 @@
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
-| @red-hat-developer-hub/plugin-cost-management | cost-management | :purple_circle: external-registry | — |
 | @backstage-community/plugin-adr | adr | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-announcements | announcements | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-app-visualizer | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
@@ -93,6 +91,7 @@
 | @aws/aws-codepipeline-plugin-for-backstage | backstage-plugins-for-aws | :red_circle: no-features | — |
 | @backstage-community/plugin-bookmarks | bookmarks | :red_circle: no-features | — |
 | @proberaum/backstage-plugin-config-viewer | config-viewer | :red_circle: no-features | — |
+| @red-hat-developer-hub/plugin-cost-management | cost-management | :red_circle: no-features | — |
 | @dynatrace/backstage-plugin-dql | dynatrace-dql | :red_circle: no-features | — |
 | @proberaum/backstage-plugin-env-viewer | env-viewer | :red_circle: no-features | — |
 | @proberaum/backstage-plugin-icon-viewer | icon-viewer | :red_circle: no-features | — |
@@ -121,7 +120,7 @@
 | @red-hat-developer-hub/backstage-plugin-analytics-module-adoption-insights | adoption-insights | supported |
 | @backstage-community/plugin-adr-backend | adr | other |
 | @backstage-community/search-backend-module-adr | adr | other |
-| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-catalog-backend-module-ai-resource-extensions | ai-integrations | other |
+| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-model-server | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-model-catalog | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-kserve-kubeflow-connector-backend | ai-integrations | other |
@@ -222,9 +221,9 @@
 | @backstage-community/plugin-tech-insights-backend-module-jsonfc | tech-insights | other |
 | @backstage-community/plugin-tech-radar-backend | tech-radar | supported |
 | @backstage-community/plugin-todo-backend | todo | other |
-| @red-hat-developer-hub/backstage-plugin-scaffolder-backend-module-x2a | x2a | other |
 | @red-hat-developer-hub/backstage-plugin-x2a-backend | x2a | other |
 | @red-hat-developer-hub/backstage-plugin-x2a-mcp-extras | x2a | other |
+| @red-hat-developer-hub/backstage-plugin-x2a-scaffolder-module | x2a | other |
 
 </details>
 
@@ -248,6 +247,4 @@ have standard Module Federation exports that the CLI can detect.
 Plugins classified as **baked-in** ship inside the RHDH container image and are not
 published as separate OCI artifacts.
 
-Plugins classified as **external-registry** are hosted on a non-GHCR registry
-(e.g., `quay.io`) and cannot be inspected by this report.
 
