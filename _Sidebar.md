@@ -12,6 +12,7 @@
 
 ### 📊 Generated Reports
 * [Backstage Compatibility Report](Backstage-Compatibility-Report)
+* [NFS Readiness Report](NFS-Readiness-Report)
 * [Workspace Status Reports](Workspace-Status-Reports)
   * [main](main)
   * [release-1.10](release-1.10)
