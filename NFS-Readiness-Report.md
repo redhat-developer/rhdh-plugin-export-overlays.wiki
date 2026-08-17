@@ -1,28 +1,26 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-08-17 06:18 UTC
+**Generated:** 2026-08-17 19:43 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 42 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 44 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
-| :red_circle: no-features | 32 | `backstage.features` field absent or empty in OCI artifact |
-| :large_blue_circle: baked-in | 1 | Ships inside the RHDH container image (local path, not OCI) |
+| :red_circle: no-features | 31 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
 | — backend-only | 111 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 75 total — **42** NFS-ready (56%)
+**Frontend plugins:** 75 total — **44** NFS-ready (58%)
 
 ### By Support Tier
 
-#### Red Hat Supported (GA + Tech Preview) (19/20 frontend plugins NFS-ready — 95%)
+#### Red Hat Supported (GA + Tech Preview) (20/20 frontend plugins NFS-ready — 100%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
-| @red-hat-developer-hub/backstage-plugin-extensions | extensions | :large_blue_circle: baked-in | — |
 | @red-hat-developer-hub/backstage-plugin-adoption-insights | adoption-insights | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./adoption-insights-translations-module` → @backstage/FrontendModule |
 | @backstage-community/plugin-analytics-provider-segment | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-auth | app-defaults | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
@@ -33,11 +31,12 @@
 | @backstage/plugin-signals | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-techdocs | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-bulk-import | bulk-import | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
+| @red-hat-developer-hub/backstage-plugin-extensions | extensions | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-global-header | global-header | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./global-header-module` → @backstage/FrontendModule, `./global-header-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-homepage | homepage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule, `./homepage-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant | intelligent-assistant | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./intelligent-assistant-fab-module` → @backstage/FrontendModule, `./intelligent-assistant-translations-module` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-orchestrator | orchestrator | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./orchestrator-translations-module` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets | orchestrator | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
+| @red-hat-developer-hub/backstage-plugin-orchestrator | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./orchestrator-translations-module` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-quickstart | quickstart | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./quickstart-init-module` → @backstage/FrontendModule, `./quickstart-translations-module` → @backstage/FrontendModule |
 | @backstage-community/plugin-rbac | rbac | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage-community/plugin-tech-radar | tech-radar | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
@@ -72,7 +71,7 @@
 | @roadiehq/backstage-plugin-security-insights | roadie-backstage-plugins | :red_circle: no-features | — |
 | @backstage-community/plugin-sonarqube | sonarqube | :red_circle: no-features | — |
 
-#### Other (9/31 frontend plugins NFS-ready — 29%)
+#### Other (10/31 frontend plugins NFS-ready — 32%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -81,6 +80,7 @@
 | @backstage/plugin-app-visualizer | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @backstage/plugin-auth | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-boost | boost | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./boost-translations-module` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-konflux | konflux | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-servicenow | servicenow | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-theme | theme | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @backstage-community/plugin-todo | todo | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
@@ -96,7 +96,6 @@
 | @proberaum/backstage-plugin-env-viewer | env-viewer | :red_circle: no-features | — |
 | @proberaum/backstage-plugin-icon-viewer | icon-viewer | :red_circle: no-features | — |
 | @backstage-community/plugin-kiali | kiali | :red_circle: no-features | — |
-| @red-hat-developer-hub/backstage-plugin-konflux | konflux | :red_circle: no-features | — |
 | @backstage-community/plugin-mcp-chat | mcp-chat | :red_circle: no-features | — |
 | @backstage-community/backstage-plugin-mta-frontend | mta | :red_circle: no-features | — |
 | @backstage-community/plugin-multi-source-security-viewer | multi-source-security-viewer | :red_circle: no-features | — |
@@ -245,8 +244,5 @@ logic in RHDH, which recognizes these NFS feature types:
 
 Plugins classified as **no-features** were exported with `rhdh-cli >= 1.11.3` but don't
 have standard Module Federation exports that the CLI can detect.
-
-Plugins classified as **baked-in** ship inside the RHDH container image and are not
-published as separate OCI artifacts.
 
 
