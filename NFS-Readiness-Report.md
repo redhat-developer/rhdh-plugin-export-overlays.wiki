@@ -1,6 +1,6 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-08-13 19:41 UTC
+**Generated:** 2026-08-17 06:18 UTC
 
 ### Summary
 
@@ -12,7 +12,7 @@
 | :red_circle: no-features | 32 | `backstage.features` field absent or empty in OCI artifact |
 | :large_blue_circle: baked-in | 1 | Ships inside the RHDH container image (local path, not OCI) |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 109 | Backend plugin (not applicable) |
+| — backend-only | 111 | Backend plugin (not applicable) |
 
 **Frontend plugins:** 75 total — **42** NFS-ready (56%)
 
@@ -111,7 +111,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>109 backend plugins (no NFS classification needed)</summary>
+<summary>111 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -121,6 +121,8 @@
 | @backstage-community/plugin-adr-backend | adr | other |
 | @backstage-community/search-backend-module-adr | adr | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-model-server | ai-integrations | other |
+| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-agent | ai-integrations | other |
+| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-extensions | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-model-catalog | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-kserve-kubeflow-connector-backend | ai-integrations | other |
