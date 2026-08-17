@@ -19,10 +19,9 @@
 * [Plugin Catalog Index Status](Plugin-Catalog-Index-Status)
   * [main](Plugin-Catalog-Status-main)
   * [release-1.10](Plugin-Catalog-Status-release-1.10)
-* [NFS Readiness Report](NFS-Readiness-Report)
 
 ### 📈 Stats
-* **64** workspaces
+* **65** workspaces
 * **10** with patches
 
 ### 🔗 External Resources

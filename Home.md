@@ -33,7 +33,7 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 
 | Metric | Count |
 |--------|-------|
-| Total Workspaces | 64 |
+| Total Workspaces | 65 |
 | Workspaces with Patches | 10 |
 
 > 🔄 *Auto-generated from repository structure*
@@ -41,7 +41,6 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 ## Status & Reports
 
 - [Backstage Compatibility Report](Backstage-Compatibility-Report) - Current compatibility status across workspaces
-- [NFS Readiness Report](NFS-Readiness-Report) - Status of NFS adoption for plugins included in catalog
 
 ## External Resources
 
@@ -50,4 +49,4 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 - [Backstage Official Documentation](https://backstage.io/docs)
 
 ---
-*Last synced: 2026-08-10*
+*Last synced: 2026-08-17*
