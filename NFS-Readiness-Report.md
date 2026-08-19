@@ -1,27 +1,31 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-08-17 19:43 UTC
+**Generated:** 2026-08-19 06:14 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 44 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 48 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
-| :red_circle: no-features | 31 | `backstage.features` field absent or empty in OCI artifact |
+| :red_circle: no-features | 32 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 111 | Backend plugin (not applicable) |
+| — backend-only | 106 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 75 total — **44** NFS-ready (58%)
+**Frontend plugins:** 80 total — **48** NFS-ready (60%)
 
 ### By Support Tier
 
-#### Red Hat Supported (GA + Tech Preview) (20/20 frontend plugins NFS-ready — 100%)
+#### Red Hat Supported (GA + Tech Preview) (24/25 frontend plugins NFS-ready — 96%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
 | @red-hat-developer-hub/backstage-plugin-adoption-insights | adoption-insights | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./adoption-insights-translations-module` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-analytics-module-adoption-insights | adoption-insights | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
+| @backstage-community/plugin-analytics-module-ga4 | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
+| @backstage-community/plugin-analytics-module-matomo | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
+| @backstage-community/plugin-analytics-module-newrelic-browser | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @backstage-community/plugin-analytics-provider-segment | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-auth | app-defaults | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-defaults | app-defaults | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
@@ -41,6 +45,7 @@
 | @backstage-community/plugin-rbac | rbac | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage-community/plugin-tech-radar | tech-radar | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-topology | topology | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
+| @backstage/plugin-techdocs-module-addons-contrib | backstage | :red_circle: no-features | — |
 
 #### Community (14/24 frontend plugins NFS-ready — 58%)
 
@@ -110,13 +115,12 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>111 backend plugins (no NFS classification needed)</summary>
+<summary>106 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
 | @backstage-community/plugin-3scale-backend | 3scale | community |
 | @red-hat-developer-hub/backstage-plugin-adoption-insights-backend | adoption-insights | supported |
-| @red-hat-developer-hub/backstage-plugin-analytics-module-adoption-insights | adoption-insights | supported |
 | @backstage-community/plugin-adr-backend | adr | other |
 | @backstage-community/search-backend-module-adr | adr | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-model-server | ai-integrations | other |
@@ -125,9 +129,6 @@
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-model-catalog | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-kserve-kubeflow-connector-backend | ai-integrations | other |
-| @backstage-community/plugin-analytics-module-ga4 | analytics | supported |
-| @backstage-community/plugin-analytics-module-matomo | analytics | supported |
-| @backstage-community/plugin-analytics-module-newrelic-browser | analytics | supported |
 | @backstage-community/plugin-announcements-backend | announcements | other |
 | @backstage-community/plugin-search-backend-module-announcements | announcements | other |
 | apic-backstage | apiconnect | other |
@@ -162,7 +163,6 @@
 | @backstage/plugin-scaffolder-backend-module-gitlab | backstage | supported |
 | @backstage/plugin-signals-backend | backstage | supported |
 | @backstage/plugin-techdocs-backend | backstage | supported |
-| @backstage/plugin-techdocs-module-addons-contrib | backstage | supported |
 | @red-hat-developer-hub/backstage-plugin-ogx-entity-provider | boost | other |
 | @red-hat-developer-hub/backstage-plugin-bulk-import-backend | bulk-import | supported |
 | @proberaum/backstage-plugin-config-viewer-backend | config-viewer | other |
@@ -245,4 +245,20 @@ logic in RHDH, which recognizes these NFS feature types:
 Plugins classified as **no-features** were exported with `rhdh-cli >= 1.11.3` but don't
 have standard Module Federation exports that the CLI can detect.
 
+#### Reading the counts
+
+Only **nfs-ready** and **no-features** are informative here. **mixed** and
+**legacy-only** require `backstage.features` to be non-empty while containing no NFS
+type — but the CLI populates that field *from* the Module Federation entry points it
+detects, so a plugin with no NFS entry point ends up with an empty field and lands in
+**no-features** instead. A `mixed: 0 / legacy-only: 0` line therefore is not evidence
+of anything; it is the expected output shape. Read **no-features** as "not migrated".
+
+**no-features** also merges two states worth telling apart, which this report cannot
+distinguish on its own: a package that ships no Module Federation bundle at all, and a
+package that ships a servable remote whose exposed modules simply are not NFS feature
+types (`@roadiehq/backstage-plugin-{argo-cd,datadog,github-insights}` expose an
+`alpha` module in their MF manifest but declare no features). The second group is much
+closer to ready than the first. `smoke-tests-native` reports that distinction per
+package as `frontend.bundles[].mf` in its `results.json`.
 
