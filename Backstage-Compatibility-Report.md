@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.52.0`).
-21 incompatible workspaces, 6 of which are mandatory:
+20 incompatible workspaces, 6 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/sonarqube) | 1.49.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__sonarqube) |
@@ -15,7 +15,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/apiconnect](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.49.4 | :white_circle: |  |
 | [workspaces/config-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/config-viewer) | 1.48.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__config-viewer) |
 | [workspaces/dynatrace-dql](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace-dql) | 1.47.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__dynatrace-dql) |
-| [workspaces/cost-management](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/cost-management) | 1.49.4 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__cost-management) |
 | [workspaces/backstage-plugins-for-aws](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage-plugins-for-aws) | 1.43.1 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__backstage-plugins-for-aws) |
 | [workspaces/mcp-integrations](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mcp-integrations) | 1.49.4 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/mcp-integrations/backstage.json) |
 | [workspaces/npm](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/npm) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__npm) |
