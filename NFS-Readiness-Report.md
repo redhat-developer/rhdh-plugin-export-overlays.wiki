@@ -1,6 +1,6 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-08-19 06:14 UTC
+**Generated:** 2026-08-24 06:19 UTC
 
 ### Summary
 
@@ -11,7 +11,7 @@
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 32 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 106 | Backend plugin (not applicable) |
+| — backend-only | 107 | Backend plugin (not applicable) |
 
 **Frontend plugins:** 80 total — **48** NFS-ready (60%)
 
@@ -115,7 +115,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>106 backend plugins (no NFS classification needed)</summary>
+<summary>107 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -178,6 +178,7 @@
 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant-backend | intelligent-assistant | supported |
 | @backstage-community/plugin-jenkins-backend | jenkins | community |
 | @backstage-community/plugin-scaffolder-backend-module-jenkins | jenkins | community |
+| @backstage-community/plugin-auth-backend-module-keycloak-provider | keycloak | supported |
 | @backstage-community/plugin-catalog-backend-module-keycloak | keycloak | supported |
 | @backstage-community/plugin-kiali-backend | kiali | other |
 | @red-hat-developer-hub/backstage-plugin-konflux-backend | konflux | other |
