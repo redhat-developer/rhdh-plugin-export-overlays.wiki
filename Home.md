@@ -49,4 +49,4 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 - [Backstage Official Documentation](https://backstage.io/docs)
 
 ---
-*Last synced: 2026-08-17*
+*Last synced: 2026-08-24*
