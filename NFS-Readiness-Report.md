@@ -1,19 +1,19 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-08-26 06:16 UTC
+**Generated:** 2026-08-31 06:34 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 48 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 49 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
-| :red_circle: no-features | 32 | `backstage.features` field absent or empty in OCI artifact |
+| :red_circle: no-features | 31 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 107 | Backend plugin (not applicable) |
+| — backend-only | 112 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 80 total — **48** NFS-ready (60%)
+**Frontend plugins:** 80 total — **49** NFS-ready (61%)
 
 ### By Support Tier
 
@@ -47,7 +47,7 @@
 | @backstage-community/plugin-topology | topology | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage/plugin-techdocs-module-addons-contrib | backstage | :red_circle: no-features | — |
 
-#### Community (14/24 frontend plugins NFS-ready — 58%)
+#### Community (15/24 frontend plugins NFS-ready — 62%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -62,13 +62,13 @@
 | @backstage-community/plugin-jenkins | jenkins | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-lighthouse | lighthouse | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-nexus-repository-manager | nexus-repository-manager | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
+| @pagerduty/backstage-plugin | pagerduty | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-quay | quay | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-scorecard | scorecard | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./scorecard-translations-module` → @backstage/FrontendModule |
 | @backstage-community/plugin-tekton | tekton | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage-community/plugin-argocd | argocd | :red_circle: no-features | — |
 | @immobiliarelabs/backstage-plugin-gitlab | gitlab | :red_circle: no-features | — |
 | @backstage-community/plugin-jfrog-artifactory | jfrog-artifactory | :red_circle: no-features | — |
-| @pagerduty/backstage-plugin | pagerduty | :red_circle: no-features | — |
 | @roadiehq/backstage-plugin-datadog | roadie-backstage-plugins | :red_circle: no-features | — |
 | @roadiehq/backstage-plugin-github-insights | roadie-backstage-plugins | :red_circle: no-features | — |
 | @roadiehq/backstage-plugin-github-pull-requests | roadie-backstage-plugins | :red_circle: no-features | — |
@@ -115,7 +115,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>107 backend plugins (no NFS classification needed)</summary>
+<summary>112 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -141,6 +141,11 @@
 | @aws/amazon-ecs-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
 | @aws/aws-codebuild-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
 | @aws/aws-codepipeline-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
+| @backstage/plugin-auth-backend-module-github-provider | backstage | supported |
+| @backstage/plugin-auth-backend-module-gitlab-provider | backstage | supported |
+| @backstage/plugin-auth-backend-module-guest-provider | backstage | supported |
+| @backstage/plugin-auth-backend-module-microsoft-provider | backstage | supported |
+| @backstage/plugin-auth-backend-module-oidc-provider | backstage | supported |
 | @backstage/plugin-catalog-backend-module-bitbucket-cloud | backstage | community |
 | @backstage/plugin-catalog-backend-module-bitbucket-server | backstage | community |
 | @backstage/plugin-catalog-backend-module-github-org | backstage | supported |
