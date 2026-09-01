@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-09-01 17:49 UTC  
-**Source:** [main @ ee2e6a6](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-09-01 21:04 UTC  
+**Source:** [main @ ca3b88a](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
 **Backstage:** 1.54.4 | **RHDH:** 2.0  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/33539780860)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/33558608096)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | BS Mismatch | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|-------------|--------|----------------------------|-------------------------|
-| Supported | 59 | 47 | 0 | 42 | 12 | [quay.io/rhdh-community/plugin-catalog-index:2.0-bs_1.54.4-ee2e6a6](https://quay.io/rhdh-community/plugin-catalog-index:2.0-bs_1.54.4-ee2e6a6) | [d7553b5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/d7553b5c72b3c5e6651c8ae581d173886dc2b09b) |
-| Community | 48 | 44 | 0 | 42 | 4 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:2.0-bs_1.54.4-ee2e6a6](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1196909613?tag=2.0-bs_1.54.4-ee2e6a6) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
+| Supported | 59 | 47 | 0 | 42 | 12 | [quay.io/rhdh-community/plugin-catalog-index:2.0-bs_1.54.4-ca3b88a](https://quay.io/rhdh-community/plugin-catalog-index:2.0-bs_1.54.4-ca3b88a) | [d7553b5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/d7553b5c72b3c5e6651c8ae581d173886dc2b09b) |
+| Community | 48 | 44 | 0 | 42 | 4 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:2.0-bs_1.54.4-ca3b88a](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1197583083?tag=2.0-bs_1.54.4-ca3b88a) | [c01efbe](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/c01efbef853441731ccb596d56363b334691af49) |
 
 ## Supported Catalog
 
@@ -213,5 +213,94 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 
 > **Note:** This is the same "Image not found" error as above, but detected during the final Catalog Index Generation step rather than during Image Metadata Fetch. It serves as a redundancy check which normally should never happen— if you see this, the image was likely deleted or became unavailable after the metadata fetch stage. Re-run the workflow to see if this persists, as it may be a transient registry issue. The resolution steps are the same as [Image not found in registry](#image-not-found-in-registry).
 
+### Catalog index validation failed
+
+Step 5 of the generation (`scripts/validateCatalogIndex.py`) checks the generated index
+against the build metadata that produced it, without touching the network. A plugin whose
+only failing stage is **Catalog Index Validation** was built and published fine — what
+failed is the index's description of it.
+
+Each finding is written as `[rule-id] message`. Run
+`python3 scripts/validateCatalogIndex.py --list-rules` for the full set.
+
+<a id="validation-unresolved-image"></a>
+
+#### unresolved-image
+
+The index ships this package, but its image was never resolved in the registry — the
+generator logged "Image not found in registry" and carried on. Anyone who enables the
+package fails at pull time.
+
+**Fix:** publish the missing build (see [Image not found in
+registry](#image-not-found-in-registry)), or drop the package from the packages file so
+the index stops declaring it. Allowlisting is the wrong answer here: it ships a package
+that cannot be pulled.
+
+<a id="validation-unknown-image"></a>
+
+#### unknown-image
+
+The index references an image with no `plugin_builds/` entry, so the index and the build
+metadata disagree. Usually a stale `catalog-index/` committed without the matching
+`plugin_builds/`, or a rename that updated one and not the other.
+
+**Fix:** re-run the generation so both are produced from the same inputs.
+
+<a id="validation-digest-mismatch"></a>
+
+#### digest-mismatch
+
+A digest-pinned reference does not match the digest `plugin_builds/` recorded — the two
+files describe different builds of the same plugin.
+
+**Fix:** re-run the generation. If it persists, the index was edited by hand.
+
+<a id="validation-registry-not-allowed"></a>
+
+#### registry-not-allowed
+
+A reference points at a registry this index is not built against — most often a
+`ghcr.io` (community) reference leaking into a `quay.io/rhdh` (productized) index.
+
+**Fix:** correct the package's support tier so it resolves against the right registry.
+Pass `--community-registry` when the index is meant to carry community-tier packages.
+
+<a id="validation-duplicate-ref"></a>
+
+#### duplicate-ref
+
+The same package reference appears twice in `dynamic-plugins.default.yaml`. The later
+entry silently shadows the earlier one's `pluginConfig`, so whichever configuration you
+expected may not be the one that applies.
+
+**Fix:** remove the duplicate entry.
+
+<a id="validation-ref-form"></a>
+
+#### ref-form
+
+A `plugins[].package` value is neither an `oci://` reference nor a
+`./dynamic-plugins/dist/` path. Generated indexes should never produce this; it means the
+file was hand-edited or a generator step wrote a malformed value.
+
+<a id="validation-index-ref-mismatch"></a>
+
+#### index-ref-mismatch
+
+`index.json` and `dynamic-plugins.default.yaml` point at different digests for one
+package, so the Extensions UI and the installer would disagree about which build is
+current.
+
+**Fix:** re-run the generation.
+
+### Warnings that do not fail the stage
+
+`fallback-tag` means the requested build was missing and an older tag was substituted —
+the index ships a stale build. `not-digest-pinned` means a reference carries a tag rather
+than a digest, so what it resolves to can change under the index.
+`index-missing-entry` means a resolved package is missing from `index.json`, so the
+Extensions UI will not list it. None of these fail the plugin, but each is worth chasing
+before a release.
+
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/33539780860)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/33558608096)*
