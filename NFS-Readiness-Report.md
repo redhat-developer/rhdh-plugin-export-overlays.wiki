@@ -1,19 +1,19 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-09-07 06:34 UTC
+**Generated:** 2026-09-09 06:25 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 49 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 48 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 31 | `backstage.features` field absent or empty in OCI artifact |
-| :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
+| :white_circle: unknown | 1 | Could not determine status (no `--oci` flag or pull failed) |
 | — backend-only | 113 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 80 total — **49** NFS-ready (61%)
+**Frontend plugins:** 80 total — **48** NFS-ready (60%)
 
 ### By Support Tier
 
@@ -77,7 +77,7 @@
 | @roadiehq/backstage-plugin-security-insights | roadie-backstage-plugins | :red_circle: no-features | — |
 | @backstage-community/plugin-sonarqube | sonarqube | :red_circle: no-features | — |
 
-#### Other (10/30 frontend plugins NFS-ready — 33%)
+#### Other (9/30 frontend plugins NFS-ready — 30%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -90,7 +90,6 @@
 | @backstage-community/plugin-servicenow | servicenow | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-theme | theme | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @backstage-community/plugin-todo | todo | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @red-hat-developer-hub/backstage-plugin-translations | translations | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations-api-module` → @backstage/FrontendModule, `./translations-pseudo-localization-module` → @backstage/FrontendModule |
 | @backstage-community/plugin-acs | acs | :red_circle: no-features | — |
 | @aws/amazon-ecs-plugin-for-backstage | backstage-plugins-for-aws | :red_circle: no-features | — |
 | @aws/aws-codebuild-plugin-for-backstage | backstage-plugins-for-aws | :red_circle: no-features | — |
@@ -111,6 +110,7 @@
 | @red-hat-developer-hub/backstage-plugin-qe-theme | theme | :red_circle: no-features | — |
 | @red-hat-developer-hub/backstage-plugin-x2a | x2a | :red_circle: no-features | — |
 | @red-hat-developer-hub/backstage-plugin-x2a-dcr | x2a | :red_circle: no-features | — |
+| @red-hat-developer-hub/backstage-plugin-translations | translations | :white_circle: unknown | — |
 
 ### Backend-Only Plugins (not applicable)
 
