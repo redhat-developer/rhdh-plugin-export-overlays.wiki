@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.54.6`).
-42 incompatible workspaces, 22 of which are mandatory:
+41 incompatible workspaces, 21 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.52.1 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/quickstart/backstage.json) |
@@ -16,7 +16,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/dynatrace-dql](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace-dql) | 1.47.3 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__dynatrace-dql) |
 | [workspaces/adoption-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/adoption-insights) | 1.52.0 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__adoption-insights) |
 | [workspaces/extensions](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/extensions) | 1.52.1 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/extensions/backstage.json) |
-| [workspaces/global-header](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/global-header) | 1.52.1 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/global-header/backstage.json) |
 | [workspaces/roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.44.2 | :red_circle: | [BS Version History](https://github.com/RoadieHQ/roadie-backstage-plugins/commits/main/backstage.json) |
 | [workspaces/keycloak](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/keycloak) | 1.52.0 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__keycloak) |
 | [workspaces/rbac](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/rbac) | 1.52.0 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__rbac) |
