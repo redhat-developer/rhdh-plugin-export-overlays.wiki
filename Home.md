@@ -6,7 +6,7 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 
 | Component | Version |
 |-----------|---------|
-| Target Backstage | `1.54.4` |
+| Target Backstage | `1.54.6` |
 | Node.js | `24.19.0` |
 | Export CLI | `@red-hat-developer-hub/cli@2.0.3` |
 
@@ -49,4 +49,4 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 - [Backstage Official Documentation](https://backstage.io/docs)
 
 ---
-*Last synced: 2026-09-07*
+*Last synced: 2026-09-14*
