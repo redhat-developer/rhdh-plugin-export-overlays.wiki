@@ -1,23 +1,23 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-09-16 06:26 UTC
+**Generated:** 2026-09-16 16:04 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 50 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 52 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
-| :red_circle: no-features | 29 | `backstage.features` field absent or empty in OCI artifact |
+| :red_circle: no-features | 27 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 1 | Could not determine status (no `--oci` flag or pull failed) |
 | — backend-only | 114 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 80 total — **50** NFS-ready (62%)
+**Frontend plugins:** 80 total — **52** NFS-ready (65%)
 
 ### By Support Tier
 
-#### Red Hat Supported (GA + Tech Preview) (23/25 frontend plugins NFS-ready — 92%)
+#### Red Hat Supported (GA + Tech Preview) (24/25 frontend plugins NFS-ready — 96%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -33,8 +33,9 @@
 | @backstage/plugin-notifications | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-signals | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-techdocs | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
+| @backstage/plugin-techdocs-module-addons-contrib | backstage | :green_circle: nfs-ready | `./expandable-navigation` → @backstage/FrontendModule, `./report-issue` → @backstage/FrontendModule, `./text-size` → @backstage/FrontendModule, `./light-box` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-bulk-import | bulk-import | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./bulk-import-translations-module` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-extensions | extensions | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
+| @red-hat-developer-hub/backstage-plugin-extensions | extensions | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./extensions-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-global-header | global-header | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./global-header-module` → @backstage/FrontendModule, `./global-header-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-homepage | homepage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule, `./homepage-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant | intelligent-assistant | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./intelligent-assistant-fab-module` → @backstage/FrontendModule, `./intelligent-assistant-translations-module` → @backstage/FrontendModule |
@@ -44,10 +45,9 @@
 | @backstage-community/plugin-rbac | rbac | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage-community/plugin-tech-radar | tech-radar | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-topology | topology | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
-| @backstage/plugin-techdocs-module-addons-contrib | backstage | :red_circle: no-features | — |
 | @red-hat-developer-hub/backstage-plugin-app-auth | app-defaults | :white_circle: unknown | — |
 
-#### Community (16/25 frontend plugins NFS-ready — 64%)
+#### Community (17/25 frontend plugins NFS-ready — 68%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -60,17 +60,17 @@
 | @backstage-community/plugin-github-issues | github | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-github-pull-requests-board | github | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-jenkins | jenkins | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
+| @backstage-community/plugin-jfrog-artifactory | jfrog-artifactory | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage-community/plugin-lighthouse | lighthouse | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-nexus-repository-manager | nexus-repository-manager | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @pagerduty/backstage-plugin | pagerduty | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-quay | quay | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-scorecard | scorecard | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./scorecard-translations-module` → @backstage/FrontendModule |
 | @backstage-community/plugin-sonarqube | sonarqube | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @backstage-community/plugin-tekton | tekton | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
+| @backstage-community/plugin-tekton | tekton | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage-community/plugin-argocd | argocd | :red_circle: no-features | — |
 | @dynatrace/backstage-plugin-dql | dynatrace-dql | :red_circle: no-features | — |
 | @immobiliarelabs/backstage-plugin-gitlab | gitlab | :red_circle: no-features | — |
-| @backstage-community/plugin-jfrog-artifactory | jfrog-artifactory | :red_circle: no-features | — |
 | @roadiehq/backstage-plugin-datadog | roadie-backstage-plugins | :red_circle: no-features | — |
 | @roadiehq/backstage-plugin-github-insights | roadie-backstage-plugins | :red_circle: no-features | — |
 | @roadiehq/backstage-plugin-github-pull-requests | roadie-backstage-plugins | :red_circle: no-features | — |
