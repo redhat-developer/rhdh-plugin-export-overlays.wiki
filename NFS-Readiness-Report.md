@@ -1,6 +1,6 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-09-14 06:34 UTC
+**Generated:** 2026-09-16 06:26 UTC
 
 ### Summary
 
@@ -33,12 +33,12 @@
 | @backstage/plugin-notifications | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-signals | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-techdocs | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @red-hat-developer-hub/backstage-plugin-bulk-import | bulk-import | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
+| @red-hat-developer-hub/backstage-plugin-bulk-import | bulk-import | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./bulk-import-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-extensions | extensions | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-global-header | global-header | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./global-header-module` → @backstage/FrontendModule, `./global-header-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-homepage | homepage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule, `./homepage-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant | intelligent-assistant | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./intelligent-assistant-fab-module` → @backstage/FrontendModule, `./intelligent-assistant-translations-module` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-orchestrator | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./orchestrator-translations-module` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-orchestrator | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./orchestrator-translations-module` → @backstage/FrontendModule, `./orchestrator-template-card-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-quickstart | quickstart | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./quickstart-init-module` → @backstage/FrontendModule, `./quickstart-translations-module` → @backstage/FrontendModule |
 | @backstage-community/plugin-rbac | rbac | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
