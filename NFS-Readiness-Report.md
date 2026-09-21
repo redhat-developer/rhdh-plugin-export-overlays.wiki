@@ -1,23 +1,23 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-09-21 06:35 UTC
+**Generated:** 2026-09-21 20:27 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 58 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 60 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
-| :red_circle: no-features | 22 | `backstage.features` field absent or empty in OCI artifact |
+| :red_circle: no-features | 21 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
 | — backend-only | 117 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 80 total — **58** NFS-ready (72%)
+**Frontend plugins:** 81 total — **60** NFS-ready (74%)
 
 ### By Support Tier
 
-#### Red Hat Supported (GA + Tech Preview) (26/26 frontend plugins NFS-ready — 100%)
+#### Red Hat Supported (GA + Tech Preview) (27/27 frontend plugins NFS-ready — 100%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -28,10 +28,11 @@
 | @backstage-community/plugin-analytics-module-newrelic-browser | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @backstage-community/plugin-analytics-provider-segment | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-auth | app-defaults | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-app-defaults | app-defaults | :green_circle: nfs-ready | `./app-drawer-module` → @backstage/FrontendModule, `./app-defaults-translations-module` → @backstage/FrontendModule, `./catalog-plugin-override` → @backstage/FrontendPlugin, `./catalog-graph-plugin-override` → @backstage/FrontendPlugin, `./scaffolder-plugin-override` → @backstage/FrontendPlugin, `./api-docs-plugin-override` → @backstage/FrontendPlugin, `./docs-plugin-override` → @backstage/FrontendPlugin |
+| @red-hat-developer-hub/backstage-plugin-app-defaults | app-defaults | :green_circle: nfs-ready | `./app-defaults-module` → @backstage/FrontendModule, `./app-drawer-module` → @backstage/FrontendModule, `./app-defaults-translations-module` → @backstage/FrontendModule, `./catalog-plugin-override` → @backstage/FrontendPlugin, `./catalog-graph-plugin-override` → @backstage/FrontendPlugin, `./scaffolder-plugin-override` → @backstage/FrontendPlugin, `./api-docs-plugin-override` → @backstage/FrontendPlugin, `./docs-plugin-override` → @backstage/FrontendPlugin, `./learning-paths-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-integrations | app-defaults | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @backstage/plugin-kubernetes | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-notifications | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
+| @backstage/plugin-org | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-signals | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-techdocs | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-techdocs-module-addons-contrib | backstage | :green_circle: nfs-ready | `./expandable-navigation` → @backstage/FrontendModule, `./report-issue` → @backstage/FrontendModule, `./text-size` → @backstage/FrontendModule, `./light-box` → @backstage/FrontendModule |
@@ -77,7 +78,7 @@
 | @roadiehq/backstage-plugin-jira | roadie-backstage-plugins | :red_circle: no-features | — |
 | @roadiehq/backstage-plugin-security-insights | roadie-backstage-plugins | :red_circle: no-features | — |
 
-#### Other (13/30 frontend plugins NFS-ready — 43%)
+#### Other (14/30 frontend plugins NFS-ready — 46%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -86,6 +87,7 @@
 | @backstage/plugin-app-visualizer | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @backstage/plugin-auth | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-boost | boost | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
+| @red-hat-developer-hub/plugin-cost-management | cost-management | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-konflux | konflux | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-multi-source-security-viewer | multi-source-security-viewer | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @roadiehq/backstage-plugin-argo-cd | roadie-backstage-plugins | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
@@ -100,7 +102,6 @@
 | @aws/aws-codepipeline-plugin-for-backstage | backstage-plugins-for-aws | :red_circle: no-features | — |
 | @backstage-community/plugin-bookmarks | bookmarks | :red_circle: no-features | — |
 | @proberaum/backstage-plugin-config-viewer | config-viewer | :red_circle: no-features | — |
-| @red-hat-developer-hub/plugin-cost-management | cost-management | :red_circle: no-features | — |
 | @proberaum/backstage-plugin-env-viewer | env-viewer | :red_circle: no-features | — |
 | @proberaum/backstage-plugin-icon-viewer | icon-viewer | :red_circle: no-features | — |
 | @backstage-community/plugin-kiali | kiali | :red_circle: no-features | — |
