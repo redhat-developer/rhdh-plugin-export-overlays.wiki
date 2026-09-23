@@ -1,6 +1,6 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-09-21 20:27 UTC
+**Generated:** 2026-09-23 06:25 UTC
 
 ### Summary
 
@@ -11,7 +11,7 @@
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 21 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 117 | Backend plugin (not applicable) |
+| — backend-only | 118 | Backend plugin (not applicable) |
 
 **Frontend plugins:** 81 total — **60** NFS-ready (74%)
 
@@ -86,7 +86,7 @@
 | @backstage-community/plugin-announcements | announcements | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-app-visualizer | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @backstage/plugin-auth | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
-| @red-hat-developer-hub/backstage-plugin-boost | boost | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-ai-catalog | boost | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @red-hat-developer-hub/plugin-cost-management | cost-management | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-konflux | konflux | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-multi-source-security-viewer | multi-source-security-viewer | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
@@ -116,7 +116,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>117 backend plugins (no NFS classification needed)</summary>
+<summary>118 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -127,6 +127,7 @@
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-model-server | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-agent | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-extensions | ai-integrations | other |
+| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-mcp-registry-provider | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-model-catalog | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-kserve-kubeflow-connector-backend | ai-integrations | other |
