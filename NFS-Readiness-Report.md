@@ -1,19 +1,19 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-09-29 15:17 UTC
+**Generated:** 2026-09-29 15:50 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 60 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 47 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
-| :red_circle: no-features | 21 | `backstage.features` field absent or empty in OCI artifact |
+| :red_circle: no-features | 0 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 118 | Backend plugin (not applicable) |
+| — backend-only | 76 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 81 total — **60** NFS-ready (74%)
+**Frontend plugins:** 47 total — **47** NFS-ready (100%)
 
 ### By Support Tier
 
@@ -21,8 +21,8 @@
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
-| @red-hat-developer-hub/backstage-plugin-adoption-insights | adoption-insights | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./adoption-insights-translations-module` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-analytics-module-adoption-insights | adoption-insights | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
+| @red-hat-developer-hub/backstage-plugin-adoption-insights | adoption-insights | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./adoption-insights-translations-module` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-analytics-module-adoption-insights | adoption-insights | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-analytics-module-ga4 | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @backstage-community/plugin-analytics-module-matomo | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-analytics-module-newrelic-browser | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
@@ -49,11 +49,12 @@
 | @backstage-community/plugin-tech-radar | tech-radar | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-topology | topology | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 
-#### Community (19/24 frontend plugins NFS-ready — 79%)
+#### Community (20/20 frontend plugins NFS-ready — 100%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
 | @backstage-community/plugin-acr | acr | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
+| @backstage-community/plugin-argocd | argocd | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage-community/plugin-azure-devops | azure-devops | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-dynatrace | dynatrace | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-github-actions | github | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
@@ -72,77 +73,22 @@
 | @roadiehq/backstage-plugin-github-pull-requests | roadie-backstage-plugins | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-sonarqube | sonarqube | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-tekton | tekton | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
-| @backstage-community/plugin-argocd | argocd | :red_circle: no-features | — |
-| @dynatrace/backstage-plugin-dql | dynatrace-dql | :red_circle: no-features | — |
-| @immobiliarelabs/backstage-plugin-gitlab | gitlab | :red_circle: no-features | — |
-| @roadiehq/backstage-plugin-jira | roadie-backstage-plugins | :red_circle: no-features | — |
-| @roadiehq/backstage-plugin-security-insights | roadie-backstage-plugins | :red_circle: no-features | — |
-
-#### Other (14/30 frontend plugins NFS-ready — 46%)
-
-| Plugin | Workspace | Status | Features |
-|--------|-----------|--------|----------|
-| @backstage-community/plugin-adr | adr | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @backstage-community/plugin-announcements | announcements | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @backstage/plugin-app-visualizer | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
-| @backstage/plugin-auth | backstage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
-| @red-hat-developer-hub/backstage-plugin-ai-catalog | boost | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
-| @red-hat-developer-hub/plugin-cost-management | cost-management | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @red-hat-developer-hub/backstage-plugin-konflux | konflux | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @backstage-community/plugin-multi-source-security-viewer | multi-source-security-viewer | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
-| @roadiehq/backstage-plugin-argo-cd | roadie-backstage-plugins | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @backstage-community/plugin-servicenow | servicenow | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-qe-theme | theme | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-theme | theme | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
-| @backstage-community/plugin-todo | todo | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
-| @red-hat-developer-hub/backstage-plugin-translations | translations | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations-api-module` → @backstage/FrontendModule, `./translations-pseudo-localization-module` → @backstage/FrontendModule |
-| @backstage-community/plugin-acs | acs | :red_circle: no-features | — |
-| @aws/amazon-ecs-plugin-for-backstage | backstage-plugins-for-aws | :red_circle: no-features | — |
-| @aws/aws-codebuild-plugin-for-backstage | backstage-plugins-for-aws | :red_circle: no-features | — |
-| @aws/aws-codepipeline-plugin-for-backstage | backstage-plugins-for-aws | :red_circle: no-features | — |
-| @backstage-community/plugin-bookmarks | bookmarks | :red_circle: no-features | — |
-| @proberaum/backstage-plugin-config-viewer | config-viewer | :red_circle: no-features | — |
-| @proberaum/backstage-plugin-env-viewer | env-viewer | :red_circle: no-features | — |
-| @proberaum/backstage-plugin-icon-viewer | icon-viewer | :red_circle: no-features | — |
-| @backstage-community/plugin-kiali | kiali | :red_circle: no-features | — |
-| @backstage-community/plugin-mcp-chat | mcp-chat | :red_circle: no-features | — |
-| @backstage-community/backstage-plugin-mta-frontend | mta | :red_circle: no-features | — |
-| @backstage-community/plugin-npm | npm | :red_circle: no-features | — |
-| @backstage-community/plugin-tech-insights | tech-insights | :red_circle: no-features | — |
-| @backstage-community/plugin-tech-insights-maturity | tech-insights | :red_circle: no-features | — |
-| @red-hat-developer-hub/backstage-plugin-x2a | x2a | :red_circle: no-features | — |
-| @red-hat-developer-hub/backstage-plugin-x2a-dcr | x2a | :red_circle: no-features | — |
 
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>118 backend plugins (no NFS classification needed)</summary>
+<summary>76 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
 | @backstage-community/plugin-3scale-backend | 3scale | community |
 | @red-hat-developer-hub/backstage-plugin-adoption-insights-backend | adoption-insights | supported |
-| @backstage-community/plugin-adr-backend | adr | other |
-| @backstage-community/search-backend-module-adr | adr | other |
-| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-model-server | ai-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-agent | ai-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-extensions | ai-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-mcp-registry-provider | ai-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-model-catalog | ai-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | ai-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-kserve-kubeflow-connector-backend | ai-integrations | other |
-| @backstage-community/plugin-announcements-backend | announcements | other |
-| @backstage-community/plugin-search-backend-module-announcements | announcements | other |
-| apic-backstage | apiconnect | community |
 | @backstage-community/plugin-argocd-backend | argocd | community |
 | @backstage-community/plugin-azure-devops-backend | azure-devops | community |
 | @backstage-community/plugin-catalog-backend-module-azure-devops-annotator-processor | azure-devops | community |
 | @backstage-community/plugin-scaffolder-backend-module-azure-devops | azure-devops | community |
 | @backstage-community/plugin-scaffolder-backend-module-dotnet | azure-devops | community |
 | @backstage-community/plugin-search-backend-module-azure-devops | azure-devops | community |
-| @aws/amazon-ecs-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
-| @aws/aws-codebuild-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
-| @aws/aws-codepipeline-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
 | @backstage/plugin-auth-backend-module-github-provider | backstage | supported |
 | @backstage/plugin-auth-backend-module-gitlab-provider | backstage | supported |
 | @backstage/plugin-auth-backend-module-guest-provider | backstage | supported |
@@ -159,7 +105,6 @@
 | @backstage/plugin-events-backend-module-github | backstage | supported |
 | @backstage/plugin-events-backend-module-gitlab | backstage | supported |
 | @backstage/plugin-kubernetes-backend | backstage | supported |
-| @backstage/plugin-mcp-actions-backend | backstage | other |
 | @backstage/plugin-notifications-backend-module-email | backstage | supported |
 | @backstage/plugin-notifications-backend | backstage | supported |
 | @backstage/plugin-scaffolder-backend-module-azure | backstage | community |
@@ -170,36 +115,17 @@
 | @backstage/plugin-scaffolder-backend-module-gitlab | backstage | supported |
 | @backstage/plugin-signals-backend | backstage | supported |
 | @backstage/plugin-techdocs-backend | backstage | supported |
-| @red-hat-developer-hub/backstage-plugin-ogx-entity-provider | boost | other |
 | @red-hat-developer-hub/backstage-plugin-bulk-import-backend | bulk-import | supported |
-| @proberaum/backstage-plugin-config-viewer-backend | config-viewer | other |
-| @red-hat-developer-hub/plugin-cost-management-backend | cost-management | other |
-| @dynatrace/backstage-plugin-dql-backend | dynatrace-dql | community |
-| @proberaum/backstage-plugin-env-viewer-backend | env-viewer | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-extensions | extensions | supported |
 | @red-hat-developer-hub/backstage-plugin-extensions-backend | extensions | supported |
-| @proberaum/backstage-plugin-github-notifications-backend | github-notifications | other |
 | @backstage-community/plugin-search-backend-module-github-discussions | github | community |
-| @immobiliarelabs/backstage-plugin-gitlab-backend | gitlab | community |
 | @red-hat-developer-hub/backstage-plugin-homepage-backend | homepage | supported |
 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant-backend | intelligent-assistant | supported |
 | @backstage-community/plugin-jenkins-backend | jenkins | community |
 | @backstage-community/plugin-scaffolder-backend-module-jenkins | jenkins | community |
 | @backstage-community/plugin-auth-backend-module-keycloak-provider | keycloak | supported |
 | @backstage-community/plugin-catalog-backend-module-keycloak | keycloak | supported |
-| @backstage-community/plugin-kiali-backend | kiali | other |
-| @red-hat-developer-hub/backstage-plugin-konflux-backend | konflux | other |
 | @backstage-community/plugin-lighthouse-backend | lighthouse | community |
-| @backstage-community/plugin-mcp-chat-backend | mcp-chat | other |
-| @red-hat-developer-hub/backstage-plugin-kubernetes-mcp-extras | mcp-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-scaffolder-mcp-extras | mcp-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-software-catalog-mcp-extras | mcp-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-techdocs-mcp-extras | mcp-integrations | other |
-| @backstage-community/backstage-plugin-catalog-backend-module-mta-entity-provider | mta | other |
-| @backstage-community/backstage-plugin-mta-backend | mta | other |
-| @backstage-community/backstage-plugin-scaffolder-backend-module-mta | mta | other |
-| @backstage-community/plugin-multi-source-security-viewer-backend | multi-source-security-viewer | other |
-| @backstage-community/plugin-npm-backend | npm | other |
 | @red-hat-developer-hub/backstage-plugin-orchestrator-backend-module-loki | orchestrator | supported |
 | @red-hat-developer-hub/backstage-plugin-orchestrator-backend | orchestrator | supported |
 | @red-hat-developer-hub/backstage-plugin-scaffolder-backend-module-orchestrator | orchestrator | supported |
@@ -212,7 +138,6 @@
 | @backstage-community/plugin-scaffolder-backend-module-quay | quay | community |
 | @roadiehq/backstage-plugin-argo-cd-backend | roadie-backstage-plugins | community |
 | @roadiehq/scaffolder-backend-argocd | roadie-backstage-plugins | community |
-| @roadiehq/scaffolder-backend-module-aws | roadie-backstage-plugins | other |
 | @roadiehq/scaffolder-backend-module-http-request | roadie-backstage-plugins | supported |
 | @roadiehq/scaffolder-backend-module-utils | roadie-backstage-plugins | community |
 | @backstage-community/plugin-scaffolder-backend-module-kubernetes | scaffolder-backend-module-kubernetes | supported |
@@ -230,14 +155,8 @@
 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-openssf | scorecard | supported |
 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-sonarqube | scorecard | supported |
 | @red-hat-developer-hub/backstage-plugin-scorecard-backend | scorecard | supported |
-| @backstage-community/plugin-servicenow-backend | servicenow | other |
 | @backstage-community/plugin-sonarqube-backend | sonarqube | community |
-| @backstage-community/plugin-tech-insights-backend-module-jsonfc | tech-insights | other |
 | @backstage-community/plugin-tech-radar-backend | tech-radar | supported |
-| @backstage-community/plugin-todo-backend | todo | other |
-| @red-hat-developer-hub/backstage-plugin-x2a-backend | x2a | other |
-| @red-hat-developer-hub/backstage-plugin-x2a-mcp-extras | x2a | other |
-| @red-hat-developer-hub/backstage-plugin-x2a-scaffolder-module | x2a | other |
 
 </details>
 
