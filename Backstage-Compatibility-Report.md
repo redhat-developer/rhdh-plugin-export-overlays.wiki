@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.54.6`).
-13 incompatible workspaces, 0 of which are mandatory:
+12 incompatible workspaces, 0 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/icon-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/icon-viewer) | 1.48.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__icon-viewer) |
@@ -16,7 +16,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/x2a](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/x2a) | 1.49.4 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__x2a) |
 | [workspaces/env-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/env-viewer) | 1.48.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__env-viewer) |
 | [workspaces/github-notifications](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/github-notifications) | 1.48.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__github-notifications) |
-| [workspaces/mcp-chat](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mcp-chat) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__mcp-chat) |
 
 <details>
 <summary><strong>How to fix</strong></summary>
