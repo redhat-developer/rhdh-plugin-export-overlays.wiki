@@ -1,6 +1,6 @@
 ## NFS Readiness Report
 
-**Generated:** 2026-09-29 15:50 UTC
+**Generated:** 2026-09-30 06:26 UTC
 
 ### Summary
 
@@ -26,7 +26,7 @@
 | @backstage-community/plugin-analytics-module-ga4 | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @backstage-community/plugin-analytics-module-matomo | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-analytics-module-newrelic-browser | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
-| @backstage-community/plugin-analytics-provider-segment | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
+| @backstage-community/plugin-analytics-provider-segment | analytics | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-auth | app-defaults | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-defaults | app-defaults | :green_circle: nfs-ready | `./app-defaults-module` → @backstage/FrontendModule, `./app-drawer-module` → @backstage/FrontendModule, `./app-defaults-translations-module` → @backstage/FrontendModule, `./catalog-plugin-override` → @backstage/FrontendPlugin, `./catalog-graph-plugin-override` → @backstage/FrontendPlugin, `./scaffolder-plugin-override` → @backstage/FrontendPlugin, `./api-docs-plugin-override` → @backstage/FrontendPlugin, `./docs-plugin-override` → @backstage/FrontendPlugin, `./learning-paths-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-integrations | app-defaults | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
@@ -145,8 +145,8 @@
 | @backstage-community/plugin-scaffolder-backend-module-servicenow | scaffolder-backend-module-servicenow | community |
 | @backstage-community/plugin-scaffolder-backend-module-sonarqube | scaffolder-backend-module-sonarqube | community |
 | @backstage-community/plugin-catalog-backend-module-scaffolder-relation-processor | scaffolder-relation-processor | supported |
-| @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-catalog | scorecard | supported |
 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-code-coverage | scorecard | supported |
+| @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-catalog | scorecard | supported |
 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-dependabot | scorecard | supported |
 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-dora | scorecard | supported |
 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-filecheck | scorecard | supported |
