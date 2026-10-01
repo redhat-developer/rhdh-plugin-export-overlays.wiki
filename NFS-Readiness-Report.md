@@ -1,23 +1,24 @@
+
 ## NFS Readiness Report
 
-**Generated:** 2026-09-30 06:26 UTC
+**Generated:** 2026-10-01 12:01 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 47 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 46 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 0 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 0 | `backstage.features` field absent or empty in OCI artifact |
-| :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 76 | Backend plugin (not applicable) |
+| :white_circle: unknown | 1 | Could not determine status (no `--oci` flag or pull failed) |
+| — backend-only | 77 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 47 total — **47** NFS-ready (100%)
+**Frontend plugins:** 47 total — **46** NFS-ready (97%)
 
 ### By Support Tier
 
-#### Red Hat Supported (GA + Tech Preview) (27/27 frontend plugins NFS-ready — 100%)
+#### Red Hat Supported (GA + Tech Preview) (26/27 frontend plugins NFS-ready — 96%)
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -28,7 +29,7 @@
 | @backstage-community/plugin-analytics-module-newrelic-browser | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @backstage-community/plugin-analytics-provider-segment | analytics | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-auth | app-defaults | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-app-defaults | app-defaults | :green_circle: nfs-ready | `./app-defaults-module` → @backstage/FrontendModule, `./app-drawer-module` → @backstage/FrontendModule, `./app-defaults-translations-module` → @backstage/FrontendModule, `./catalog-plugin-override` → @backstage/FrontendPlugin, `./catalog-graph-plugin-override` → @backstage/FrontendPlugin, `./scaffolder-plugin-override` → @backstage/FrontendPlugin, `./api-docs-plugin-override` → @backstage/FrontendPlugin, `./docs-plugin-override` → @backstage/FrontendPlugin, `./learning-paths-module` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-app-defaults | app-defaults | :green_circle: nfs-ready | `./app-defaults-module` → @backstage/FrontendModule, `./app-drawer-module` → @backstage/FrontendModule, `./app-sidebar-module` → @backstage/FrontendModule, `./app-defaults-translations-module` → @backstage/FrontendModule, `./catalog-plugin-override` → @backstage/FrontendPlugin, `./catalog-graph-plugin-override` → @backstage/FrontendPlugin, `./scaffolder-plugin-override` → @backstage/FrontendPlugin, `./api-docs-plugin-override` → @backstage/FrontendPlugin, `./docs-plugin-override` → @backstage/FrontendPlugin, `./learning-paths-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-integrations | app-defaults | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @backstage/plugin-kubernetes | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-notifications | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
@@ -37,10 +38,9 @@
 | @backstage/plugin-techdocs | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-techdocs-module-addons-contrib | backstage | :green_circle: nfs-ready | `./expandable-navigation` → @backstage/FrontendModule, `./report-issue` → @backstage/FrontendModule, `./text-size` → @backstage/FrontendModule, `./light-box` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-bulk-import | bulk-import | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./bulk-import-translations-module` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-extensions | extensions | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./extensions-translations-module` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-extensions | extensions | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-global-header | global-header | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./global-header-module` → @backstage/FrontendModule, `./global-header-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-homepage | homepage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule, `./homepage-translations-module` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-intelligent-assistant | intelligent-assistant | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./intelligent-assistant-fab-module` → @backstage/FrontendModule, `./intelligent-assistant-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-orchestrator | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./orchestrator-translations-module` → @backstage/FrontendModule, `./orchestrator-template-card-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
 | @red-hat-developer-hub/backstage-plugin-quickstart | quickstart | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./quickstart-init-module` → @backstage/FrontendModule, `./quickstart-translations-module` → @backstage/FrontendModule |
@@ -48,6 +48,7 @@
 | @red-hat-developer-hub/backstage-plugin-scorecard | scorecard | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./scorecard-translations-module` → @backstage/FrontendModule |
 | @backstage-community/plugin-tech-radar | tech-radar | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-topology | topology | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-intelligent-assistant | intelligent-assistant | :white_circle: unknown | — |
 
 #### Community (20/20 frontend plugins NFS-ready — 100%)
 
@@ -77,12 +78,13 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>76 backend plugins (no NFS classification needed)</summary>
+<summary>77 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
 | @backstage-community/plugin-3scale-backend | 3scale | community |
 | @red-hat-developer-hub/backstage-plugin-adoption-insights-backend | adoption-insights | supported |
+| apic-backstage | apiconnect | community |
 | @backstage-community/plugin-argocd-backend | argocd | community |
 | @backstage-community/plugin-azure-devops-backend | azure-devops | community |
 | @backstage-community/plugin-catalog-backend-module-azure-devops-annotator-processor | azure-devops | community |
