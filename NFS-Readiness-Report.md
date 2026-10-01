@@ -1,7 +1,7 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-10-01 19:27 UTC
+**Generated:** 2026-10-01 19:34 UTC
 
 ### Summary
 
@@ -18,10 +18,10 @@
 
 ### By Support Tier
 
-<details>
-<summary>Front end plugins</summary>
-  
 #### Red Hat Supported (GA + Tech Preview) (27/27 frontend plugins NFS-ready — 100%)
+
+<details>
+<summary>Red Hat Supported (GA + Tech Preview) (27/27 frontend plugins NFS-ready — 100%)</summary>
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -53,7 +53,12 @@
 | @backstage-community/plugin-tech-radar | tech-radar | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-topology | topology | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 
+</details>
+
 #### Community (20/20 frontend plugins NFS-ready — 100%)
+
+<details>
+<summary>Community (20/20 frontend plugins NFS-ready — 100%)</summary>
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -78,7 +83,12 @@
 | @backstage-community/plugin-sonarqube | sonarqube | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-tekton | tekton | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 
+</details>
+
 #### Other (18/34 frontend plugins NFS-ready — 52%)
+
+<details>
+<summary>Other (18/34 frontend plugins NFS-ready — 52%)</summary>
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -118,6 +128,7 @@
 | @red-hat-developer-hub/backstage-plugin-translations | translations | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations-api-module` → @backstage/FrontendModule, `./translations-pseudo-localization-module` → @backstage/FrontendModule |
 
 </details>
+
 ### Backend-Only Plugins (not applicable)
 
 <details>
