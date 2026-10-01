@@ -1,7 +1,7 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-10-01 19:34 UTC
+**Generated:** 2026-10-01 19:57 UTC
 
 ### Summary
 
@@ -18,10 +18,10 @@
 
 ### By Support Tier
 
-#### Red Hat Supported (GA + Tech Preview) (27/27 frontend plugins NFS-ready — 100%)
+#### Red Hat Supported (GA + Tech Preview) (100%)
 
 <details>
-<summary>Red Hat Supported (GA + Tech Preview) (27/27 frontend plugins NFS-ready — 100%)</summary>
+<summary>27/27 frontend plugins NFS-ready</summary>
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -55,10 +55,10 @@
 
 </details>
 
-#### Community (20/20 frontend plugins NFS-ready — 100%)
+#### Community (100%)
 
 <details>
-<summary>Community (20/20 frontend plugins NFS-ready — 100%)</summary>
+<summary>20/20 frontend plugins NFS-ready</summary>
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -85,10 +85,10 @@
 
 </details>
 
-#### Other (18/34 frontend plugins NFS-ready — 52%)
+#### Other (52%)
 
 <details>
-<summary>Other (18/34 frontend plugins NFS-ready — 52%)</summary>
+<summary>18/34 frontend plugins NFS-ready</summary>
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
