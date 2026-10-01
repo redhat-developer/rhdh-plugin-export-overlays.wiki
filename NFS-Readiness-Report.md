@@ -1,7 +1,7 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-10-01 19:22 UTC
+**Generated:** 2026-10-01 19:27 UTC
 
 ### Summary
 
@@ -18,8 +18,8 @@
 
 ### By Support Tier
 
-echo "<details>"
-  echo "<summary>Front end plugins</summary>"
+<details>
+<summary>Front end plugins</summary>
   
 #### Red Hat Supported (GA + Tech Preview) (27/27 frontend plugins NFS-ready — 100%)
 
