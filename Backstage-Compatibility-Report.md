@@ -1,6 +1,6 @@
 #### Backstage-incompatible workspaces
 
-Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.54.6`).
+Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.54.9`).
 11 incompatible workspaces, 0 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
