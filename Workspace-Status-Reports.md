@@ -5,6 +5,7 @@ This repository publishes regularly generated workspace status pages for merged 
 ## Available Branch Reports
 
 - [`main`](main)
+- [`release-2.1`](release-2.1)
 - [`release-1.10`](release-1.10)
 - [`release-1.9`](release-1.9)
 

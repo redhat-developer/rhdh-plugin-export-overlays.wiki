@@ -28,7 +28,7 @@ The export tooling is provided by the `@red-hat-developer-hub/cli` package (spec
 
 | Component | Version |
 |-----------|---------|
-| Backstage | `1.54.6` |
+| Backstage | `1.54.9` |
 | Node.js | `24.19.0` |
 | CLI | `@red-hat-developer-hub/cli@2.1.0` |
 
@@ -182,12 +182,14 @@ Workflow: [`update-plugins-repo-refs.yaml`](https://github.com/redhat-developer/
 **Example structure:**
 
 ```
-workspaces/backstage/plugins/api-docs-module-protoc-gen-doc/
+workspaces/<workspace>/plugins/<plugin>/
 └── overlay/
     ├── package.json
     └── src/
-        └── api.ts
+        └── index.ts
 ```
+
+For a real-world example of bundling backend features via an overlay, see [`gitlab-backend`](../workspaces/gitlab/packages/gitlab-backend/overlay).
 
 ### When to Use Patches
 

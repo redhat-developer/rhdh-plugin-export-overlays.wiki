@@ -13,6 +13,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | [05 - Version Updates](Version-Updates) | Updating Backstage target/minimum versions |
 | [06 - Patch Management](Patch-Management) | Creating, updating, and retiring patches |
 | [07 - Plugin Catalog Index](Plugin-Catalog-Index-Generation) | How the catalog index is built, published, and monitored |
+| [08 - Creating Release Branches](Creating-Release-Branches) | Admin runbook for cutting `release-x.y` from `main` |
 
 ---
 
@@ -44,7 +45,8 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | Fix build failure | [02 - Export Tools](Export-Tools#troubleshooting) |
 | Sync metadata | [04 - Metadata Synchronization](Metadata-Synchronization) |
 | Create/update a patch | [06 - Patch Management](Patch-Management) |
-| Check branch workspace status reports | [Workspace Status Reports](Workspace-Status-Reports) |
+| Create a release branch from main | [08 - Creating Release Branches](Creating-Release-Branches) |
+| Check branch workspace status reports | [Workspace Status Reports](https://github.com/redhat-developer/rhdh-plugin-export-overlays/wiki/Workspace-Status-Reports) |
 
 ---
 
@@ -52,7 +54,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 
 | Component | Version |
 |-----------|---------|
-| Backstage | `1.54.6` |
+| Backstage | `1.54.9` |
 | Node.js | `24.19.0` |
 | CLI | `@red-hat-developer-hub/cli@2.1.0` |
 
