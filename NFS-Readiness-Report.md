@@ -1,7 +1,7 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-10-07 06:26 UTC
+**Generated:** 2026-10-12 06:42 UTC
 
 ### Summary
 
@@ -43,7 +43,7 @@
 | @red-hat-developer-hub/backstage-plugin-bulk-import | bulk-import | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./bulk-import-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-extensions | extensions | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-global-header | global-header | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./global-header-module` → @backstage/FrontendModule, `./global-header-translations-module` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-homepage | homepage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule, `./homepage-translations-module` → @backstage/FrontendModule |
+| @red-hat-developer-hub/backstage-plugin-homepage | homepage | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./homepage-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant | intelligent-assistant | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./intelligent-assistant-fab-module` → @backstage/FrontendModule, `./intelligent-assistant-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-orchestrator | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./orchestrator-translations-module` → @backstage/FrontendModule, `./orchestrator-template-card-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets | orchestrator | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
