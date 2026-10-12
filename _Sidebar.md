@@ -2,6 +2,7 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
 * [Export Tools](Export-Tools)
+* [Managing E2E Secrets](Managing-E2E-Secrets)
 
 ### 🔧 Plugin Maintenance
 * [Plugin Owner Guide](Plugin-Owner-Guide)

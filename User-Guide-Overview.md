@@ -14,6 +14,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | [06 - Patch Management](Patch-Management) | Creating, updating, and retiring patches |
 | [07 - Plugin Catalog Index](Plugin-Catalog-Index-Generation) | How the catalog index is built, published, and monitored |
 | [08 - Creating Release Branches](Creating-Release-Branches) | Admin runbook for cutting `release-x.y` from `main` |
+| [09 - Managing E2E Secrets](Managing-E2E-Secrets) | Repository secret naming, local test entry points, and upstream secrets reference |
 
 ---
 
@@ -24,6 +25,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | Path | Purpose |
 |------|---------|
 | `versions.json` | Target Backstage version, Node version, CLI version |
+| `e2e-secrets.profile.json` | Collection and path selectors for local E2E secrets |
 | `plugins-regexps` | Auto-discovery scope patterns |
 | `workspaces/[name]/source.json` | Source repo URL, ref, and Backstage version (Model A: overlay build) |
 | `workspaces/[name]/plugins-list.yaml` | Plugin paths and export arguments |
@@ -46,6 +48,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | Sync metadata | [04 - Metadata Synchronization](Metadata-Synchronization) |
 | Create/update a patch | [06 - Patch Management](Patch-Management) |
 | Create a release branch from main | [08 - Creating Release Branches](Creating-Release-Branches) |
+| Manage E2E secrets | [09 - Managing E2E Secrets](Managing-E2E-Secrets) |
 | Check branch workspace status reports | [Workspace Status Reports](https://github.com/redhat-developer/rhdh-plugin-export-overlays/wiki/Workspace-Status-Reports) |
 
 ---
@@ -55,8 +58,8 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | Component | Version |
 |-----------|---------|
 | Backstage | `1.54.9` |
-| Node.js | `24.19.0` |
-| CLI | `@red-hat-developer-hub/cli@2.1.0` |
+| Node.js | `24.21.0` |
+| CLI | `@red-hat-developer-hub/cli@2.1.2` |
 
 > 🔄 *Auto-generated when synced to wiki*
 
@@ -65,6 +68,6 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 ## Prerequisites
 
 - **Git** with access to this repository
-- **Node.js** version `24.19.0` (or as specified in `versions.json`)
+- **Node.js** version `24.21.0` (or as specified in `versions.json`)
 - **GitHub CLI** (`gh`) for workflow triggers
 - Basic understanding of Backstage plugin architecture
