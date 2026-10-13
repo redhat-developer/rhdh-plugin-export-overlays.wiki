@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — release-2.1
 
-**Build date:** 2026-10-13 13:37 UTC  
-**Source:** [release-2.1 @ 78b3697](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/release-2.1)  
+**Build date:** 2026-10-13 13:40 UTC  
+**Source:** [release-2.1 @ 853fbe8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/release-2.1)  
 **Backstage:** 1.54.9 | **RHDH:** 2.1  
 **Catalog index branch:** [catalog-index-release-2.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-release-2.1)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/38406132025)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/38406334977)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | BS Mismatch | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|-------------|--------|----------------------------|-------------------------|
-| Supported | 69 | 69 | 0 | 0 | 0 | [quay.io/rhdh-community/plugin-catalog-index:2.1-bs_1.54.9-78b3697](https://quay.io/rhdh-community/plugin-catalog-index:2.1-bs_1.54.9-78b3697) | [78b3697](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/78b3697510997e51ecc2b178ad29c21788403f71) |
-| Community | 37 | 37 | 0 | 0 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:2.1-bs_1.54.9-78b3697](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1379253385?tag=2.1-bs_1.54.9-78b3697) | [78b3697](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/78b3697510997e51ecc2b178ad29c21788403f71) |
+| Supported | 69 | 69 | 0 | 0 | 0 | [quay.io/rhdh-community/plugin-catalog-index:2.1-bs_1.54.9-853fbe8](https://quay.io/rhdh-community/plugin-catalog-index:2.1-bs_1.54.9-853fbe8) | [853fbe8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/853fbe852d396322e2b80946a87eec07e962788a) |
+| Community | 37 | 37 | 0 | 0 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:2.1-bs_1.54.9-853fbe8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1379269337?tag=2.1-bs_1.54.9-853fbe8) | [853fbe8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/853fbe852d396322e2b80946a87eec07e962788a) |
 
 ## Supported Catalog
 
@@ -87,7 +87,7 @@
 | [red-hat-developer-hub-backstage-plugin-scorecard-backend-module-jira](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/scorecard/metadata/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-jira.yaml) | `@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-jira` | 4.4.2 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-jira:bs_1.54.9__4.4.2](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-scorecard-backend-module-jira/1379242604?tag=bs_1.54.9__4.4.2) |
 | [red-hat-developer-hub-backstage-plugin-scorecard-backend-module-openssf](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/scorecard/metadata/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-openssf.yaml) | `@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-openssf` | 2.0.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-openssf:bs_1.54.9__2.0.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-scorecard-backend-module-openssf/1379244733?tag=bs_1.54.9__2.0.1) |
 | [red-hat-developer-hub-backstage-plugin-scorecard-backend-module-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/scorecard/metadata/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-sonarqube.yaml) | `@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-sonarqube` | 4.4.2 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-sonarqube:bs_1.54.9__4.4.2](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fred-hat-developer-hub-backstage-plugin-scorecard-backend-module-sonarqube/1379250844?tag=bs_1.54.9__4.4.2) |
-| [roadiehq-scaffolder-backend-module-http-request](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-module-http-request.yaml) | `@roadiehq/scaffolder-backend-module-http-request` | 5.9.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-http-request:bs_1.54.9__5.9.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-module-http-request/1379178420?tag=bs_1.54.9__5.9.0) |
+| [roadiehq-scaffolder-backend-module-http-request](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-module-http-request.yaml) | `@roadiehq/scaffolder-backend-module-http-request` | 5.9.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-http-request:bs_1.54.9__5.9.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-module-http-request/1379261076?tag=bs_1.54.9__5.9.0) |
 
 ## Community Catalog
 
@@ -131,7 +131,7 @@
 | [roadiehq-backstage-plugin-github-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-github-insights.yaml) | `@roadiehq/backstage-plugin-github-insights` | 3.6.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-insights:bs_1.54.9__3.6.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-github-insights/1379246251?tag=bs_1.54.9__3.6.0) |
 | [roadiehq-backstage-plugin-github-pull-requests](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-github-pull-requests.yaml) | `@roadiehq/backstage-plugin-github-pull-requests` | 3.9.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-pull-requests:bs_1.54.9__3.9.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-github-pull-requests/1379249461?tag=bs_1.54.9__3.9.0) |
 | [roadiehq-scaffolder-backend-argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-argocd.yaml) | `@roadiehq/scaffolder-backend-argocd` | 1.9.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-argocd:bs_1.54.9__1.9.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-argocd/1379258919?tag=bs_1.54.9__1.9.0) |
-| [roadiehq-scaffolder-backend-module-utils](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-module-utils.yaml) | `@roadiehq/scaffolder-backend-module-utils` | 4.2.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-utils:bs_1.54.9__4.2.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-module-utils/1379180144?tag=bs_1.54.9__4.2.1) |
+| [roadiehq-scaffolder-backend-module-utils](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/release-2.1/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-module-utils.yaml) | `@roadiehq/scaffolder-backend-module-utils` | 4.2.1 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-utils:bs_1.54.9__4.2.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-module-utils/1379263512?tag=bs_1.54.9__4.2.1) |
 
 
 ## Troubleshooting
@@ -276,4 +276,4 @@ Extensions UI will not list it. None of these fail the plugin, but each is worth
 before a release.
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/38406132025)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/38406334977)*
