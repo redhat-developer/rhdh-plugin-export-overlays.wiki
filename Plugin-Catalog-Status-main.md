@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-10-13 13:52 UTC  
-**Source:** [main @ 0742993](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main)  
+**Build date:** 2026-10-13 14:05 UTC  
+**Source:** [main @ 3020903](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/30209030f220328b3036b1535cb532bad8591a03)  
 **Backstage:** 1.54.9 | **RHDH:** 2.2  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/38407934109)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/38409932766)  
 
 ## Summary
 
 | Tier | Total | Passed | Outdated | BS Mismatch | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|----------|-------------|--------|----------------------------|-------------------------|
-| Supported | 69 | 69 | 0 | 0 | 0 | [quay.io/rhdh-community/plugin-catalog-index:2.2-bs_1.54.9-0742993](https://quay.io/rhdh-community/plugin-catalog-index:2.2-bs_1.54.9-0742993) | [0742993](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/07429936e2a8c07adcc4c6e0df755aeb5c64c182) |
-| Community | 37 | 37 | 0 | 0 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:2.2-bs_1.54.9-0742993](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1379340000?tag=2.2-bs_1.54.9-0742993) | [0742993](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/07429936e2a8c07adcc4c6e0df755aeb5c64c182) |
+| Supported | 69 | 69 | 0 | 0 | 0 | [quay.io/rhdh-community/plugin-catalog-index:2.2-bs_1.54.9-3020903](https://quay.io/rhdh-community/plugin-catalog-index:2.2-bs_1.54.9-3020903) | [3020903](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/30209030f220328b3036b1535cb532bad8591a03) |
+| Community | 37 | 37 | 0 | 0 | 0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/plugin-catalog-index:2.2-bs_1.54.9-3020903](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fplugin-catalog-index/1379423586?tag=2.2-bs_1.54.9-3020903) | [3020903](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/30209030f220328b3036b1535cb532bad8591a03) |
 
 ## Supported Catalog
 
@@ -35,16 +35,16 @@
 | [backstage-plugin-auth-backend-module-guest-provider](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-auth-backend-module-guest-provider.yaml) | `@backstage/plugin-auth-backend-module-guest-provider` | 0.2.22 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-auth-backend-module-guest-provider:bs_1.54.9__0.2.22](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-auth-backend-module-guest-provider/1379298296?tag=bs_1.54.9__0.2.22) |
 | [backstage-plugin-auth-backend-module-microsoft-provider](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-auth-backend-module-microsoft-provider.yaml) | `@backstage/plugin-auth-backend-module-microsoft-provider` | 0.3.18 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-auth-backend-module-microsoft-provider:bs_1.54.9__0.3.18](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-auth-backend-module-microsoft-provider/1379302255?tag=bs_1.54.9__0.3.18) |
 | [backstage-plugin-auth-backend-module-oidc-provider](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-auth-backend-module-oidc-provider.yaml) | `@backstage/plugin-auth-backend-module-oidc-provider` | 0.4.20 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-auth-backend-module-oidc-provider:bs_1.54.9__0.4.20](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-auth-backend-module-oidc-provider/1379313378?tag=bs_1.54.9__0.4.20) |
-| [backstage-plugin-catalog-backend-module-github](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-github.yaml) | `@backstage/plugin-catalog-backend-module-github` | 0.13.5 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-github:bs_1.54.9__0.13.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-github/1379306715?tag=bs_1.54.9__0.13.5) |
-| [backstage-plugin-catalog-backend-module-github-org](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-github-org.yaml) | `@backstage/plugin-catalog-backend-module-github-org` | 0.3.25 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-github-org:bs_1.54.9__0.3.25](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-github-org/1379302105?tag=bs_1.54.9__0.3.25) |
-| [backstage-plugin-catalog-backend-module-gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-gitlab.yaml) | `@backstage/plugin-catalog-backend-module-gitlab` | 0.8.7 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-gitlab:bs_1.54.9__0.8.7](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-gitlab/1379310537?tag=bs_1.54.9__0.8.7) |
-| [backstage-plugin-catalog-backend-module-gitlab-org](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-gitlab-org.yaml) | `@backstage/plugin-catalog-backend-module-gitlab-org` | 0.2.24 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-gitlab-org:bs_1.54.9__0.2.24](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-gitlab-org/1379313922?tag=bs_1.54.9__0.2.24) |
-| [backstage-plugin-catalog-backend-module-ldap](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-ldap.yaml) | `@backstage/plugin-catalog-backend-module-ldap` | 0.12.8 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-ldap:bs_1.54.9__0.12.8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-ldap/1379321180?tag=bs_1.54.9__0.12.8) |
-| [backstage-plugin-catalog-backend-module-msgraph](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-msgraph.yaml) | `@backstage/plugin-catalog-backend-module-msgraph` | 0.10.5 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-msgraph:bs_1.54.9__0.10.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-msgraph/1379328582?tag=bs_1.54.9__0.10.5) |
-| [backstage-plugin-events-backend-module-github](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-events-backend-module-github.yaml) | `@backstage/plugin-events-backend-module-github` | 0.4.15 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-events-backend-module-github:bs_1.54.9__0.4.15](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-events-backend-module-github/1379036302?tag=bs_1.54.9__0.4.15) |
-| [backstage-plugin-events-backend-module-gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-events-backend-module-gitlab.yaml) | `@backstage/plugin-events-backend-module-gitlab` | 0.3.15 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-events-backend-module-gitlab:bs_1.54.9__0.3.15](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-events-backend-module-gitlab/1379037772?tag=bs_1.54.9__0.3.15) |
-| [backstage-plugin-kubernetes](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-kubernetes.yaml) | `@backstage/plugin-kubernetes` | 0.12.22 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-kubernetes:bs_1.54.9__0.12.22](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-kubernetes/1379048661?tag=bs_1.54.9__0.12.22) |
-| [backstage-plugin-kubernetes-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-kubernetes-backend.yaml) | `@backstage/plugin-kubernetes-backend` | 0.21.10 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-kubernetes-backend:bs_1.54.9__0.21.10](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-kubernetes-backend/1379055926?tag=bs_1.54.9__0.21.10) |
+| [backstage-plugin-catalog-backend-module-github](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-github.yaml) | `@backstage/plugin-catalog-backend-module-github` | 0.13.5 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-github:bs_1.54.9__0.13.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-github/1379388622?tag=bs_1.54.9__0.13.5) |
+| [backstage-plugin-catalog-backend-module-github-org](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-github-org.yaml) | `@backstage/plugin-catalog-backend-module-github-org` | 0.3.25 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-github-org:bs_1.54.9__0.3.25](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-github-org/1379383694?tag=bs_1.54.9__0.3.25) |
+| [backstage-plugin-catalog-backend-module-gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-gitlab.yaml) | `@backstage/plugin-catalog-backend-module-gitlab` | 0.8.7 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-gitlab:bs_1.54.9__0.8.7](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-gitlab/1379392620?tag=bs_1.54.9__0.8.7) |
+| [backstage-plugin-catalog-backend-module-gitlab-org](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-gitlab-org.yaml) | `@backstage/plugin-catalog-backend-module-gitlab-org` | 0.2.24 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-gitlab-org:bs_1.54.9__0.2.24](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-gitlab-org/1379396184?tag=bs_1.54.9__0.2.24) |
+| [backstage-plugin-catalog-backend-module-ldap](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-ldap.yaml) | `@backstage/plugin-catalog-backend-module-ldap` | 0.12.8 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-ldap:bs_1.54.9__0.12.8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-ldap/1379402822?tag=bs_1.54.9__0.12.8) |
+| [backstage-plugin-catalog-backend-module-msgraph](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-msgraph.yaml) | `@backstage/plugin-catalog-backend-module-msgraph` | 0.10.5 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-msgraph:bs_1.54.9__0.10.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-msgraph/1379410315?tag=bs_1.54.9__0.10.5) |
+| [backstage-plugin-events-backend-module-github](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-events-backend-module-github.yaml) | `@backstage/plugin-events-backend-module-github` | 0.4.15 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-events-backend-module-github:bs_1.54.9__0.4.15](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-events-backend-module-github/1379385965?tag=bs_1.54.9__0.4.15) |
+| [backstage-plugin-events-backend-module-gitlab](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-events-backend-module-gitlab.yaml) | `@backstage/plugin-events-backend-module-gitlab` | 0.3.15 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-events-backend-module-gitlab:bs_1.54.9__0.3.15](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-events-backend-module-gitlab/1379389218?tag=bs_1.54.9__0.3.15) |
+| [backstage-plugin-kubernetes](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-kubernetes.yaml) | `@backstage/plugin-kubernetes` | 0.12.22 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-kubernetes:bs_1.54.9__0.12.22](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-kubernetes/1379407442?tag=bs_1.54.9__0.12.22) |
+| [backstage-plugin-kubernetes-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-kubernetes-backend.yaml) | `@backstage/plugin-kubernetes-backend` | 0.21.10 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-kubernetes-backend:bs_1.54.9__0.21.10](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-kubernetes-backend/1379415574?tag=bs_1.54.9__0.21.10) |
 | [backstage-plugin-notifications](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-notifications.yaml) | `@backstage/plugin-notifications` | 0.5.20 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-notifications:bs_1.54.9__0.5.20](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-notifications/1379071200?tag=bs_1.54.9__0.5.20) |
 | [backstage-plugin-notifications-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-notifications-backend.yaml) | `@backstage/plugin-notifications-backend` | 0.6.8 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-notifications-backend:bs_1.54.9__0.6.8](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-notifications-backend/1379074462?tag=bs_1.54.9__0.6.8) |
 | [backstage-plugin-notifications-backend-module-email](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-notifications-backend-module-email.yaml) | `@backstage/plugin-notifications-backend-module-email` | 0.3.24 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-notifications-backend-module-email:bs_1.54.9__0.3.24](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-notifications-backend-module-email/1379079785?tag=bs_1.54.9__0.3.24) |
@@ -118,8 +118,8 @@
 | [backstage-community-plugin-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/sonarqube/metadata/backstage-community-plugin-sonarqube.yaml) | `@backstage-community/plugin-sonarqube` | 1.2.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube:bs_1.54.9__1.2.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-sonarqube/1379234374?tag=bs_1.54.9__1.2.0) |
 | [backstage-community-plugin-sonarqube-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/sonarqube/metadata/backstage-community-plugin-sonarqube-backend.yaml) | `@backstage-community/plugin-sonarqube-backend` | 1.2.0 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube-backend:bs_1.54.9__1.2.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-sonarqube-backend/1379236688?tag=bs_1.54.9__1.2.0) |
 | [backstage-community-plugin-tekton](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/tekton/metadata/backstage-community-plugin-tekton.yaml) | `@backstage-community/plugin-tekton` | 4.0.5 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tekton:bs_1.54.9__4.0.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-tekton/1379230844?tag=bs_1.54.9__4.0.5) |
-| [backstage-plugin-catalog-backend-module-bitbucket-cloud](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-bitbucket-cloud.yaml) | `@backstage/plugin-catalog-backend-module-bitbucket-cloud` | 0.5.14 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-cloud:bs_1.54.9__0.5.14](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-bitbucket-cloud/1379281807?tag=bs_1.54.9__0.5.14) |
-| [backstage-plugin-catalog-backend-module-bitbucket-server](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-bitbucket-server.yaml) | `@backstage/plugin-catalog-backend-module-bitbucket-server` | 0.5.14 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-server:bs_1.54.9__0.5.14](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-bitbucket-server/1379285242?tag=bs_1.54.9__0.5.14) |
+| [backstage-plugin-catalog-backend-module-bitbucket-cloud](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-bitbucket-cloud.yaml) | `@backstage/plugin-catalog-backend-module-bitbucket-cloud` | 0.5.14 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-cloud:bs_1.54.9__0.5.14](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-bitbucket-cloud/1379362420?tag=bs_1.54.9__0.5.14) |
+| [backstage-plugin-catalog-backend-module-bitbucket-server](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-catalog-backend-module-bitbucket-server.yaml) | `@backstage/plugin-catalog-backend-module-bitbucket-server` | 0.5.14 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-server:bs_1.54.9__0.5.14](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-catalog-backend-module-bitbucket-server/1379366094?tag=bs_1.54.9__0.5.14) |
 | [backstage-plugin-scaffolder-backend-module-azure](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-scaffolder-backend-module-azure.yaml) | `@backstage/plugin-scaffolder-backend-module-azure` | 0.2.25 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-azure:bs_1.54.9__0.2.25](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-scaffolder-backend-module-azure/1379096558?tag=bs_1.54.9__0.2.25) |
 | [backstage-plugin-scaffolder-backend-module-bitbucket-cloud](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-scaffolder-backend-module-bitbucket-cloud.yaml) | `@backstage/plugin-scaffolder-backend-module-bitbucket-cloud` | 0.3.10 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-bitbucket-cloud:bs_1.54.9__0.3.10](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-scaffolder-backend-module-bitbucket-cloud/1379100754?tag=bs_1.54.9__0.3.10) |
 | [backstage-plugin-scaffolder-backend-module-bitbucket-server](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/backstage/metadata/backstage-plugin-scaffolder-backend-module-bitbucket-server.yaml) | `@backstage/plugin-scaffolder-backend-module-bitbucket-server` | 0.2.25 | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-bitbucket-server:bs_1.54.9__0.2.25](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-plugin-scaffolder-backend-module-bitbucket-server/1379104585?tag=bs_1.54.9__0.2.25) |
@@ -138,9 +138,48 @@
 
 Common issues reported on the status page and how to resolve them.
 
+### Build failed — catalog index validation
+
+**What it means:** Step 5 (`validateCatalogIndex.py`) found a blocking issue. The `catalog-index-{branch}` git branch may still be updated for debugging, but **OCI publish is skipped** when generation fails (`--validate-mode gate` in the generate workflow).
+
+**Always fails (every branch):**
+
+- [Image not found in registry](#image-not-found-in-registry) — no exact tag and no fallback.
+- Missing, empty, or unreadable `io.backstage.dynamic-packages` on any plugin image.
+- `dynamic-plugins.default.yaml` does not list every package from `default.packages.yaml`.
+- [DPDY `package:` is a tag, not a digest](#validation-not-digest-pinned) — the tag points at the manifest list.
+
+**Fails only on `release-*` (`--strict`):**
+
+- [Plugin marked as outdated](#plugin-marked-as-outdated) (version fallback).
+- [Backstage version mismatch](#backstage-version-mismatch).
+- Plugin version regressed vs the previous published catalog index (see below). `strict: false` on a release line opts only this check out.
+
+**What to do:** Fix the underlying issue (publish the plugin, restore the annotation, bump the workspace). On `main`, fallback, mismatch, and version-regression issues are warnings and the catalog still publishes. Those warnings appear on the generated status page.
+
+<a id="validation-version-regression"></a>
+
+### Plugin version regressed vs previous release
+
+**What it means:** The supported catalog resolved a plugin to an **older npm/plugin version** than the last published catalog index for this RHDH version — even though the OCI image exists and installed cleanly. On `main` the status page lists these under Version regression; on `release-*` the build fails unless `strict: false` was used for an emergency rollback.
+
+**Common cause:** Metadata was bumped before the new plugin image was published; the pipeline fell back to an older tag and nobody rebuilt the index after publish.
+
+**What to do:**
+
+1. Publish the correct plugin version for the requested tag.
+2. Re-run catalog index generation (on `release-*`, `--strict` enforces this automatically).
+3. On `main`, this is a warning only until the next `release-*` build.
+
+### Missing io.backstage.dynamic-packages annotation
+
+**What it means:** The OCI image exists but lacks the `io.backstage.dynamic-packages` manifest annotation required for dynamic plugin installation. This **always fails** the build on every branch and tier.
+
+**What to do:** Re-export and publish the plugin with `@red-hat-developer-hub/cli plugin package` so the annotation is set. Verify with `skopeo inspect --raw` on the image manifest.
+
 ### Backstage version mismatch
 
-**What it means:** The plugin's workspace targets an older Backstage minor version than the one expected by the current branch. The plugin is still included in the catalog index: community (ghcr.io) builds use the workspace's actual Backstage version in the image tag so the image can resolve. The status page flags this as a warning so you can update the workspace when a compatible upstream version is available.
+**What it means:** The plugin's workspace targets an older Backstage minor version than the one expected by the current branch. The plugin is still included in the catalog index: community (ghcr.io) builds use the workspace's actual Backstage version in the image tag so the image can resolve. The status page flags this as a warning so you can update the workspace when a compatible upstream version is available. On `release-*` branches with `--strict`, this **fails** the build instead.
 
 **Common cause:** The upstream plugin repository has not yet released a version compatible with the latest Backstage version, or the workspace's `source.json` `repo-ref` points to an older tag.
 
@@ -152,7 +191,7 @@ Common issues reported on the status page and how to resolve them.
 
 ### Plugin marked as outdated
 
-**What it means:** The exact requested image tag couldn't be found. Instead the latest published tag for the same Backstage/RHDH version line is being used as a fallback. The plugin is still included in the catalog index rather than being removed entirely.
+**What it means:** The exact requested image tag couldn't be found. Instead the latest published tag for the same Backstage/RHDH version line is being used as a fallback. The plugin is still included in the catalog index rather than being removed entirely. On `main` this is a warning; on `release-*` with `--strict` this **fails** the build and blocks OCI publish.
 
 **When this happens:**
 
@@ -170,7 +209,7 @@ If this fallback also fails (no older tag exists), the plugin will instead appea
 
 ### Image not found in registry
 
-**What it means:** No OCI image exists in the container registry for *any* tag matching the plugin's Backstage or RHDH version. The pipeline has no image to use — not even an older one to fall back to (see [Outdated](#plugin-marked-as-outdated)) — so the plugin is excluded from the catalog index entirely.
+**What it means:** No OCI image exists in the container registry for *any* tag matching the plugin's Backstage or RHDH version. The pipeline has no image to use — not even an older one to fall back to (see [Outdated](#plugin-marked-as-outdated)) — so the plugin is excluded from the catalog index entirely. This **always fails** the build on every branch.
 
 **When this happens:**
 
@@ -232,11 +271,16 @@ files describe different builds of the same plugin.
 
 #### registry-not-allowed
 
-A reference points at a registry this index is not built against — most often a
-`ghcr.io` (community) reference leaking into a `quay.io/rhdh` (productized) index.
+A selected plugin's OCI reference uses the wrong registry for its support tier.
+`support: community` must use the exact `--community-registry` base; every other
+support tier must use the exact `--registry` base. The policy checks the DPDY,
+`plugin_builds/`, `index.json`, and selected Package entities, and always fails
+`update-index.sh` even when `--validate-mode` is `report` or `off`.
 
-**Fix:** correct the package's support tier so it resolves against the right registry.
-Pass `--community-registry` when the index is meant to carry community-tier packages.
+**Fix:** correct the Package entity's support tier or republish the image to its
+expected registry, then regenerate the index. Pass `--community-registry` for
+community-tier packages when they use a different base; if omitted, community uses
+`--registry`. This finding cannot be allowlisted.
 
 <a id="validation-duplicate-ref"></a>
 
@@ -264,14 +308,56 @@ current.
 
 **Fix:** re-run the generation.
 
+<a id="validation-missing-annotation"></a>
+
+#### missing-annotation
+
+The OCI image exists but lacks a usable `io.backstage.dynamic-packages` annotation:
+missing, empty, or present but not readable Base64/JSON (RHIDP-16251 / RHDHBUGS-2530).
+This always **fails** the build.
+
+**Fix:** re-export and publish the plugin with `@red-hat-developer-hub/cli plugin package`
+so the annotation is set. Verify with `skopeo inspect` on the image manifest.
+
+<a id="validation-dpdy-missing-package"></a>
+
+#### dpdy-missing-package
+
+A package listed in `default.packages.yaml` is not in `dynamic-plugins.default.yaml`.
+Matching is by npm name / derived image name, so swapping one package for another of the
+same count still fails.
+
+**Fix:** restore the missing package in metadata so DPDY generation includes it, or
+remove it from `default.packages.yaml` if it should not ship.
+
+<a id="validation-not-digest-pinned"></a>
+
+#### not-digest-pinned
+
+A `plugins[].package` value is an `oci://` tag (`:2.1.0--4.2.5`) rather than a
+child-manifest digest (`@sha256:…`). Tags resolve to the OCI index / manifest list,
+which does not carry `io.backstage.dynamic-packages`, so `install-dynamic-plugins`
+fails with `InstallException: No plugins found` (RHDHBUGS-3815). This **always
+fails** the build on every branch.
+
+Typical cause: the plugin image was not in the registry yet when the catalog index
+was generated, so Step 4 never rewrote the tag copied from metadata.
+
+**Fix:** publish the plugin image, then re-run catalog index generation. Do not
+allowlist a missing digest — a tag-only DPDY entry is not installable.
+
 ### Warnings that do not fail the stage
 
 `fallback-tag` means the requested build was missing and an older tag was substituted —
-the index ships a stale build. `not-digest-pinned` means a reference carries a tag rather
-than a digest, so what it resolves to can change under the index.
-`index-missing-entry` means a resolved package is missing from `index.json`, so the
-Extensions UI will not list it. None of these fail the plugin, but each is worth chasing
-before a release.
+the index ships a stale build. `backstage-version-mismatch` means the workspace targets
+an older Backstage minor than this branch. `version-regression` means the plugin version
+is lower than the previous published catalog index (RHIDP-16252); the status page
+renders these from `stages.validate.warnings`.
+`index-missing-entry` means a resolved package
+is missing from `index.json`, so the Extensions UI will not list it.
+
+None of these fail the plugin's `validate` stage, but `--strict` (release branches)
+fails the **build** on them.
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/38407934109)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/38409932766)*
