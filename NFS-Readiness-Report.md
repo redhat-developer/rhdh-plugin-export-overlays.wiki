@@ -1,7 +1,7 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-10-26 06:35 UTC
+**Generated:** 2026-10-28 06:19 UTC
 
 ### Summary
 
@@ -12,7 +12,7 @@
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 15 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 118 | Backend plugin (not applicable) |
+| — backend-only | 119 | Backend plugin (not applicable) |
 
 **Frontend plugins:** 81 total — **66** NFS-ready (81%)
 
@@ -132,7 +132,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>118 backend plugins (no NFS classification needed)</summary>
+<summary>119 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -220,6 +220,7 @@
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-extensions | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-mcp-registry-provider | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-model-catalog | ai-integrations | other |
+| @red-hat-developer-hub/backstage-plugin-catalog-backend-module-skills-catalog-provider | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | ai-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-kserve-kubeflow-connector-backend | ai-integrations | other |
 | @backstage-community/plugin-announcements-backend | announcements | other |
