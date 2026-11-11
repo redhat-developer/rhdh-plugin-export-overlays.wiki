@@ -1,7 +1,7 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-11-09 06:24 UTC
+**Generated:** 2026-11-11 06:16 UTC
 
 ### Summary
 
@@ -12,7 +12,7 @@
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 15 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 119 | Backend plugin (not applicable) |
+| — backend-only | 120 | Backend plugin (not applicable) |
 
 **Frontend plugins:** 81 total — **66** NFS-ready (81%)
 
@@ -132,7 +132,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>119 backend plugins (no NFS classification needed)</summary>
+<summary>120 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -250,6 +250,7 @@
 | @backstage-community/plugin-npm-backend | npm | other |
 | @roadiehq/scaffolder-backend-module-aws | roadie-backstage-plugins | other |
 | @backstage-community/plugin-servicenow-backend | servicenow | other |
+| @backstage-community/plugin-tech-insights-backend | tech-insights | other |
 | @backstage-community/plugin-tech-insights-backend-module-jsonfc | tech-insights | other |
 | @backstage-community/plugin-todo-backend | todo | other |
 | @red-hat-developer-hub/backstage-plugin-x2a-backend | x2a | other |
