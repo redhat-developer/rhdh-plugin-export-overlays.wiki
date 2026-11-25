@@ -1,17 +1,17 @@
 # Plugin Catalog Index Status — main
 
-**Build date:** 2026-11-25 17:48 UTC  
-**Source:** [main @ 8cf804c](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/8cf804c9534bd7aeaf27bcab8051c759efab2620)  
+**Build date:** 2026-11-25 19:06 UTC  
+**Source:** [main @ 181a598](https://github.com/redhat-developer/rhdh-plugin-export-overlays/commit/181a598540aaeee3c575994c0c789c3e16512072)  
 **Backstage:** 1.57.1 | **RHDH:** 2.2  
 **Catalog index branch:** [catalog-index-main](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/catalog-index-main)  
-**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/45668078474)  
+**Workflow run:** [View run](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/45681333243)  
 
 ## Summary
 
 | Tier | Total | Passed | ⏳ Outdated | 🧬 BS Mismatch | 🔁 Same tag | 📉 Old tag | Failed | Latest Catalog Index Image | Last Successful Publish |
 |------|-------|--------|------------|---------------|------------|-----------|--------|----------------------------|-------------------------|
 | Supported | 69 | 59 | 26 | 59 | 27 | 20 | 10 | [quay.io/rhdh-community/plugin-catalog-index](https://quay.io/repository/rhdh-community/plugin-catalog-index?tab=tags) | — |
-| Community | 37 | 13 | 0 | 13 | 6 | 0 | 24 | — | — |
+| Community | 37 | 15 | 0 | 13 | 6 | 0 | 22 | — | — |
 
 🔁 Same tag: this branch publishes the same OCI tag as [release-2.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/release-2.1), so a rebuild from either branch can overwrite the other image. 📉 Old tag: this branch builds an older version than [release-2.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/release-2.1).
 
@@ -134,7 +134,7 @@
 
 ## Community Catalog
 
-### Failed (24)
+### Failed (22)
 
 | Plugin | Package | Version | Failed Stage | Reason |
 |--------|---------|---------|--------------|--------|
@@ -160,8 +160,6 @@
 | [backstage-community-plugin-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/sonarqube/metadata/backstage-community-plugin-sonarqube.yaml) | [`@backstage-community/plugin-sonarqube`](https://www.npmjs.com/package/@backstage-community/plugin-sonarqube/v/1.3.0) | [1.3.0](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube:bs_1.54.5__1.3.0) | Image Metadata Fetch | [Image not found in registry](#image-not-found-in-registry): [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube:bs_1.54.5__1.3.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-sonarqube) |
 | [backstage-community-plugin-sonarqube-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/sonarqube/metadata/backstage-community-plugin-sonarqube-backend.yaml) | [`@backstage-community/plugin-sonarqube-backend`](https://www.npmjs.com/package/@backstage-community/plugin-sonarqube-backend/v/1.3.0) | [1.3.0](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube-backend:bs_1.54.5__1.3.0) | Image Metadata Fetch | [Image not found in registry](#image-not-found-in-registry): [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube-backend:bs_1.54.5__1.3.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-sonarqube-backend) |
 | [backstage-community-plugin-tekton](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/tekton/metadata/backstage-community-plugin-tekton.yaml) | [`@backstage-community/plugin-tekton`](https://www.npmjs.com/package/@backstage-community/plugin-tekton/v/4.0.5) | [4.0.5](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tekton:bs_1.54.7__4.0.5) | Image Metadata Fetch | [Image not found in registry](#image-not-found-in-registry): [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tekton:bs_1.54.7__4.0.5](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fbackstage-community-plugin-tekton) |
-| [pagerduty-backstage-plugin](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/pagerduty/metadata/pagerduty-backstage-plugin.yaml) | [`@pagerduty/backstage-plugin`](https://www.npmjs.com/package/@pagerduty/backstage-plugin/v/0.21.1) | [0.21.1](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin:bs_1.57.1__0.21.1) | Image Metadata Fetch | [Image not found in registry](#image-not-found-in-registry): [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin:bs_1.57.1__0.21.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fpagerduty-backstage-plugin) |
-| [pagerduty-backstage-plugin-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/pagerduty/metadata/pagerduty-backstage-plugin-backend.yaml) | [`@pagerduty/backstage-plugin-backend`](https://www.npmjs.com/package/@pagerduty/backstage-plugin-backend/v/0.14.0) | [0.14.0](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin-backend:bs_1.57.1__0.14.0) | Image Metadata Fetch | [Image not found in registry](#image-not-found-in-registry): [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin-backend:bs_1.57.1__0.14.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fpagerduty-backstage-plugin-backend) |
 
 ### 🧬 [Backstage Version Mismatch](#backstage-version-mismatch) (13)
 
@@ -183,6 +181,13 @@
 | [roadiehq-backstage-plugin-github-pull-requests](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-backstage-plugin-github-pull-requests.yaml) | [`@roadiehq/backstage-plugin-github-pull-requests`](https://www.npmjs.com/package/@roadiehq/backstage-plugin-github-pull-requests/v/3.9.0) | [roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.57.1 | 🧬 BS mismatch [1.54.6](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-pull-requests:bs_1.54.6__3.9.0) | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-pull-requests:bs_1.54.6__3.9.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-backstage-plugin-github-pull-requests) |
 | [roadiehq-scaffolder-backend-argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-argocd.yaml) | [`@roadiehq/scaffolder-backend-argocd`](https://www.npmjs.com/package/@roadiehq/scaffolder-backend-argocd/v/1.9.0) | [roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.57.1 | 🧬 BS mismatch [1.54.6](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-argocd:bs_1.54.6__1.9.0) | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-argocd:bs_1.54.6__1.9.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-argocd) |
 | [roadiehq-scaffolder-backend-module-utils](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/roadie-backstage-plugins/metadata/roadiehq-scaffolder-backend-module-utils.yaml) | [`@roadiehq/scaffolder-backend-module-utils`](https://www.npmjs.com/package/@roadiehq/scaffolder-backend-module-utils/v/4.2.1) | [roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.57.1 | 🧬 BS mismatch [1.54.6](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-utils:bs_1.54.6__4.2.1) | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-utils:bs_1.54.6__4.2.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Froadiehq-scaffolder-backend-module-utils) |
+
+### Passed (2)
+
+| Plugin | Package | Version | OCI Reference |
+|--------|---------|---------|---------------|
+| [pagerduty-backstage-plugin](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/pagerduty/metadata/pagerduty-backstage-plugin.yaml) | [`@pagerduty/backstage-plugin`](https://www.npmjs.com/package/@pagerduty/backstage-plugin/v/0.21.1) | [0.21.1](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin:bs_1.57.1__0.21.1) | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin:bs_1.57.1__0.21.1](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fpagerduty-backstage-plugin/1637049448?tag=bs_1.57.1__0.21.1) |
+| [pagerduty-backstage-plugin-backend](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/main/workspaces/pagerduty/metadata/pagerduty-backstage-plugin-backend.yaml) | [`@pagerduty/backstage-plugin-backend`](https://www.npmjs.com/package/@pagerduty/backstage-plugin-backend/v/0.14.0) | [0.14.0](https://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin-backend:bs_1.57.1__0.14.0) | [ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin-backend:bs_1.57.1__0.14.0](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pkgs/container/rhdh-plugin-export-overlays%2Fpagerduty-backstage-plugin-backend/1637040247?tag=bs_1.57.1__0.14.0) |
 
 
 ## Troubleshooting
@@ -456,4 +461,4 @@ None of these fail the plugin's `validate` stage, but `--strict` (release branch
 fails the **build** on them.
 
 ---
-*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/45668078474)*
+*Auto-generated by the [catalog index generation pipeline](https://github.com/redhat-developer/rhdh-plugin-export-overlays/actions/runs/45681333243)*
