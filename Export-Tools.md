@@ -28,8 +28,8 @@ The export tooling is provided by the `@red-hat-developer-hub/cli` package (spec
 
 | Component | Version |
 |-----------|---------|
-| Backstage | `1.54.9` |
-| Node.js | `24.21.0` |
+| Backstage | `1.57.1` |
+| Node.js | `24.22.1` |
 | CLI | `@red-hat-developer-hub/cli@2.2.1` |
 
 ```bash
