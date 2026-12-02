@@ -1,7 +1,7 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-11-30 06:25 UTC
+**Generated:** 2026-12-02 06:22 UTC
 
 ### Summary
 
@@ -12,7 +12,7 @@
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 15 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 120 | Backend plugin (not applicable) |
+| — backend-only | 121 | Backend plugin (not applicable) |
 
 **Frontend plugins:** 81 total — **66** NFS-ready (81%)
 
@@ -132,7 +132,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>120 backend plugins (no NFS classification needed)</summary>
+<summary>121 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -229,6 +229,7 @@
 | @aws/amazon-ecs-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
 | @aws/aws-codebuild-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
 | @aws/aws-codepipeline-plugin-for-backstage-backend | backstage-plugins-for-aws | other |
+| @red-hat-developer-hub/backstage-plugin-agentic-chat-backend | boost | other |
 | @red-hat-developer-hub/backstage-plugin-ogx-entity-provider | boost | other |
 | @proberaum/backstage-plugin-config-viewer-backend | config-viewer | other |
 | @red-hat-developer-hub/plugin-cost-management-backend | cost-management | other |
