@@ -1,12 +1,11 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.57.1`).
-54 incompatible workspaces, 28 of which are mandatory:
+53 incompatible workspaces, 27 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.54.6 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
 | [workspaces/apiconnect](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.54.6 | :red_circle: |  |
-| [workspaces/quay](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quay) | 1.54.7 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quay) |
 | [workspaces/sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/sonarqube) | 1.54.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__sonarqube) |
 | [workspaces/azure-devops](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/azure-devops) | 1.54.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__azure-devops) |
 | [workspaces/argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/argocd) | 1.54.7 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__argocd) |
