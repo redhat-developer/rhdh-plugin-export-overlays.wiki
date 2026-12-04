@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.57.1`).
-52 incompatible workspaces, 26 of which are mandatory:
+51 incompatible workspaces, 25 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.54.6 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
@@ -28,7 +28,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/tekton](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/tekton) | 1.54.7 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__tekton) |
 | [workspaces/jfrog-artifactory](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/jfrog-artifactory) | 1.54.7 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__jfrog-artifactory) |
 | [workspaces/scaffolder-backend-module-sonarqube](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-sonarqube) | 1.54.5 | :red_circle: |  |
-| [workspaces/3scale](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/3scale) | 1.54.5 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__3scale) |
 | [workspaces/scorecard](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/scorecard) | 1.54.6 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scorecard) |
 | [workspaces/icon-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/icon-viewer) | 1.48.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__icon-viewer) |
 | [workspaces/mta](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/mta) | 1.49.4 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__mta) |
