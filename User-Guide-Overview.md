@@ -58,7 +58,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | Component | Version |
 |-----------|---------|
 | Backstage | `1.57.1` |
-| Node.js | `24.22.1` |
+| Node.js | `24.22.3` |
 | CLI | `@red-hat-developer-hub/cli@2.2.1` |
 
 > 🔄 *Auto-generated when synced to wiki*
@@ -68,6 +68,6 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 ## Prerequisites
 
 - **Git** with access to this repository
-- **Node.js** version `24.22.1` (or as specified in `versions.json`)
+- **Node.js** version `24.22.3` (or as specified in `versions.json`)
 - **GitHub CLI** (`gh`) for workflow triggers
 - Basic understanding of Backstage plugin architecture
