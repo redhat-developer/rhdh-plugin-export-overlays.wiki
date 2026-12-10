@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.57.1`).
-36 incompatible workspaces, 14 of which are mandatory:
+35 incompatible workspaces, 14 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.54.6 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
@@ -34,7 +34,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/npm](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/npm) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__npm) |
 | [workspaces/bookmarks](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/bookmarks) | 1.49.2 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__bookmarks) |
 | [workspaces/theme](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/theme) | 1.54.6 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__theme) |
-| [workspaces/ai-integrations](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/ai-integrations) | 1.54.6 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__ai-integrations) |
 | [workspaces/tech-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/tech-insights) | 1.54.5 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__tech-insights) |
 | [workspaces/x2a](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/x2a) | 1.49.4 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__x2a) |
 | [workspaces/env-viewer](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/env-viewer) | 1.48.3 | :white_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__env-viewer) |
