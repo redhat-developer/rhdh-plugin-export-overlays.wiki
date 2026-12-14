@@ -59,7 +59,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 |-----------|---------|
 | Backstage | `1.57.1` |
 | Node.js | `24.22.3` |
-| CLI | `@red-hat-developer-hub/cli@2.2.1` |
+| CLI | `@red-hat-developer-hub/cli@2.2.2` |
 
 > 🔄 *Auto-generated when synced to wiki*
 
