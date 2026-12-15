@@ -1,14 +1,12 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.57.1`).
-33 incompatible workspaces, 13 of which are mandatory:
+31 incompatible workspaces, 11 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.54.6 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quickstart) |
 | [workspaces/apiconnect](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.54.6 | :red_circle: |  |
-| [workspaces/argocd](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/argocd) | 1.54.7 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__argocd) |
 | [workspaces/app-defaults](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/app-defaults) | 1.54.6 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__app-defaults) |
-| [workspaces/topology](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/topology) | 1.54.7 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__topology) |
 | [workspaces/backstage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.54.9 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__backstage) |
 | [workspaces/homepage](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/homepage) | 1.54.6 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/homepage/backstage.json) |
 | [workspaces/adoption-insights](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/adoption-insights) | 1.54.6 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__adoption-insights) |
