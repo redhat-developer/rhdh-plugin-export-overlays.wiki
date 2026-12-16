@@ -1,30 +1,31 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-12-14 06:28 UTC
+**Generated:** 2026-12-16 06:15 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 66 | All entry points are NFS feature types |
-| :yellow_circle: mixed | 1 | Some NFS entry points, some legacy/unrecognized |
+| :green_circle: nfs-ready | 65 | All entry points are NFS feature types |
+| :yellow_circle: mixed | 2 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 14 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
 | — backend-only | 122 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 81 total — **66** NFS-ready (81%)
+**Frontend plugins:** 81 total — **65** NFS-ready (80%)
 
 ### By Support Tier
 
-#### Red Hat Supported (GA + Tech Preview) (96%)
+#### Red Hat Supported (GA + Tech Preview) (92%)
 
 <details>
-<summary>26/27 frontend plugins NFS-ready</summary>
+<summary>25/27 frontend plugins NFS-ready</summary>
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
+| @red-hat-developer-hub/backstage-plugin-app-defaults | app-defaults | :yellow_circle: mixed | `.` → @backstage/FrontendFeatureLoader, `./app-defaults-module` → @backstage/FrontendModule, `./app-layout-module` → @backstage/FrontendModule, `./app-drawer-module` → @backstage/FrontendModule, `./app-sidebar-module` → @backstage/FrontendModule, `./app-defaults-translations-module` → @backstage/FrontendModule, `./global-header` → @backstage/FrontendPlugin, `./global-header-module` → @backstage/FrontendModule, `./global-header-translations-module` → @backstage/FrontendModule, `./theme-module` → @backstage/FrontendModule, `./catalog-plugin-override` → @backstage/FrontendPlugin, `./catalog-module` → @backstage/FrontendModule, `./catalog-graph-plugin-override` → @backstage/FrontendPlugin, `./scaffolder-plugin-override` → @backstage/FrontendPlugin, `./api-docs-plugin-override` → @backstage/FrontendPlugin, `./docs-plugin-override` → @backstage/FrontendPlugin, `./learning-paths-module` → @backstage/FrontendModule |
 | @backstage/plugin-techdocs-module-addons-contrib | backstage | :yellow_circle: mixed | `./alpha` → @backstage/FrontendFeatureLoader, `./expandable-navigation` → @backstage/FrontendModule, `./report-issue` → @backstage/FrontendModule, `./text-size` → @backstage/FrontendModule, `./light-box` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-adoption-insights | adoption-insights | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin, `./adoption-insights-translations-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-analytics-module-adoption-insights | adoption-insights | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
@@ -33,7 +34,6 @@
 | @backstage-community/plugin-analytics-module-newrelic-browser | analytics | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendModule |
 | @backstage-community/plugin-analytics-provider-segment | analytics | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-auth | app-defaults | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
-| @red-hat-developer-hub/backstage-plugin-app-defaults | app-defaults | :green_circle: nfs-ready | `./app-defaults-module` → @backstage/FrontendModule, `./app-layout-module` → @backstage/FrontendModule, `./app-drawer-module` → @backstage/FrontendModule, `./app-sidebar-module` → @backstage/FrontendModule, `./app-defaults-translations-module` → @backstage/FrontendModule, `./catalog-plugin-override` → @backstage/FrontendPlugin, `./catalog-module` → @backstage/FrontendModule, `./catalog-graph-plugin-override` → @backstage/FrontendPlugin, `./scaffolder-plugin-override` → @backstage/FrontendPlugin, `./api-docs-plugin-override` → @backstage/FrontendPlugin, `./docs-plugin-override` → @backstage/FrontendPlugin, `./learning-paths-module` → @backstage/FrontendModule |
 | @red-hat-developer-hub/backstage-plugin-app-integrations | app-defaults | :green_circle: nfs-ready | `.` → @backstage/FrontendModule |
 | @backstage/plugin-kubernetes | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage/plugin-notifications | backstage | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
