@@ -1,7 +1,7 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-12-16 06:15 UTC
+**Generated:** 2026-12-21 06:22 UTC
 
 ### Summary
 
@@ -12,7 +12,7 @@
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
 | :red_circle: no-features | 14 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 122 | Backend plugin (not applicable) |
+| — backend-only | 121 | Backend plugin (not applicable) |
 
 **Frontend plugins:** 81 total — **65** NFS-ready (80%)
 
@@ -132,7 +132,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>122 backend plugins (no NFS classification needed)</summary>
+<summary>121 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -210,7 +210,6 @@
 | @roadiehq/backstage-plugin-argo-cd-backend | roadie-backstage-plugins | community |
 | @roadiehq/scaffolder-backend-argocd | roadie-backstage-plugins | community |
 | @roadiehq/scaffolder-backend-module-aws | roadie-backstage-plugins | community |
-| @roadiehq/scaffolder-backend-module-http-request | roadie-backstage-plugins | community |
 | @roadiehq/scaffolder-backend-module-utils | roadie-backstage-plugins | community |
 | @backstage-community/plugin-scaffolder-backend-module-servicenow | scaffolder | community |
 | @backstage-community/plugin-scaffolder-backend-module-sonarqube | scaffolder | community |
