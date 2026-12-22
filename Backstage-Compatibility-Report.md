@@ -1,7 +1,7 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.58.0`).
-62 incompatible workspaces, 35 of which are mandatory:
+61 incompatible workspaces, 34 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/quickstart](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/quickstart) | 1.57.3 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/quickstart/backstage.json) |
@@ -26,7 +26,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/nexus-repository-manager](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/nexus-repository-manager) | 1.57.1 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/nexus-repository-manager/backstage.json) |
 | [workspaces/roadie-backstage-plugins](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.55.2 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__roadie-backstage-plugins) |
 | [workspaces/keycloak](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/keycloak) | 1.57.1 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/keycloak/backstage.json) |
-| [workspaces/rbac](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/rbac) | 1.54.7 | :red_circle: | [Automatic PR](https://github.com/redhat-developer/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__rbac) |
 | [workspaces/tech-radar](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/tech-radar) | 1.57.1 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/tech-radar/backstage.json) |
 | [workspaces/intelligent-assistant](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/intelligent-assistant) | 1.57.1 | :red_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/intelligent-assistant/backstage.json) |
 | [workspaces/acr](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/main/workspaces/acr) | 1.57.1 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acr/backstage.json) |
