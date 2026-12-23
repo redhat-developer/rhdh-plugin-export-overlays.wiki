@@ -1,20 +1,20 @@
 
 ## NFS Readiness Report
 
-**Generated:** 2026-12-21 06:22 UTC
+**Generated:** 2026-12-23 06:15 UTC
 
 ### Summary
 
 | Status | Count | Description |
 |--------|-------|-------------|
-| :green_circle: nfs-ready | 65 | All entry points are NFS feature types |
+| :green_circle: nfs-ready | 66 | All entry points are NFS feature types |
 | :yellow_circle: mixed | 2 | Some NFS entry points, some legacy/unrecognized |
 | :orange_circle: legacy-only | 0 | Entry points present but none are NFS types |
-| :red_circle: no-features | 14 | `backstage.features` field absent or empty in OCI artifact |
+| :red_circle: no-features | 13 | `backstage.features` field absent or empty in OCI artifact |
 | :white_circle: unknown | 0 | Could not determine status (no `--oci` flag or pull failed) |
-| — backend-only | 121 | Backend plugin (not applicable) |
+| — backend-only | 118 | Backend plugin (not applicable) |
 
-**Frontend plugins:** 81 total — **65** NFS-ready (80%)
+**Frontend plugins:** 81 total — **66** NFS-ready (81%)
 
 ### By Support Tier
 
@@ -88,10 +88,10 @@
 
 </details>
 
-#### Other (58%)
+#### Other (61%)
 
 <details>
-<summary>18/31 frontend plugins NFS-ready</summary>
+<summary>19/31 frontend plugins NFS-ready</summary>
 
 | Plugin | Workspace | Status | Features |
 |--------|-----------|--------|----------|
@@ -106,7 +106,6 @@
 | @proberaum/backstage-plugin-icon-viewer | icon-viewer | :red_circle: no-features | — |
 | @backstage-community/plugin-kiali | kiali | :red_circle: no-features | — |
 | @backstage-community/backstage-plugin-mta-frontend | mta | :red_circle: no-features | — |
-| @backstage-community/plugin-npm | npm | :red_circle: no-features | — |
 | @red-hat-developer-hub/backstage-plugin-x2a-dcr | x2a | :red_circle: no-features | — |
 | @backstage-community/plugin-acs | acs | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-adr | adr | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
@@ -118,6 +117,7 @@
 | @red-hat-developer-hub/backstage-plugin-konflux | konflux | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-mcp-chat | mcp-chat | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-multi-source-security-viewer | multi-source-security-viewer | :green_circle: nfs-ready | `.` → @backstage/FrontendPlugin |
+| @backstage-community/plugin-npm | npm | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-servicenow | servicenow | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin, `./translations` → @backstage/FrontendModule |
 | @backstage-community/plugin-tech-insights | tech-insights | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
 | @backstage-community/plugin-tech-insights-maturity | tech-insights | :green_circle: nfs-ready | `./alpha` → @backstage/FrontendPlugin |
@@ -132,7 +132,7 @@
 ### Backend-Only Plugins (not applicable)
 
 <details>
-<summary>121 backend plugins (no NFS classification needed)</summary>
+<summary>118 backend plugins (no NFS classification needed)</summary>
 
 | Plugin | Workspace | Tier |
 |--------|-----------|------|
@@ -241,9 +241,6 @@
 | @backstage-community/plugin-kiali-backend | kiali | other |
 | @red-hat-developer-hub/backstage-plugin-konflux-backend | konflux | other |
 | @backstage-community/plugin-mcp-chat-backend | mcp-chat | other |
-| @red-hat-developer-hub/backstage-plugin-kubernetes-mcp-extras | mcp-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-scaffolder-mcp-extras | mcp-integrations | other |
-| @red-hat-developer-hub/backstage-plugin-software-catalog-mcp-extras | mcp-integrations | other |
 | @red-hat-developer-hub/backstage-plugin-techdocs-mcp-extras | mcp-integrations | other |
 | @backstage-community/backstage-plugin-catalog-backend-module-mta-entity-provider | mta | other |
 | @backstage-community/backstage-plugin-mta-backend | mta | other |
